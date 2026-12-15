@@ -1,0 +1,2607 @@
+customer_id,signup_date,city,region,city_tier,age_band,preferred_channel
+CUST00001,2024-02-26,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00002,2025-02-22,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00003,2025-04-07,Indore,Central,Tier-2,35-44,Mobile App
+CUST00004,2025-01-18,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00005,2025-04-08,Delhi,North,Tier-1,18-24,Web
+CUST00006,2024-11-22,Lucknow,North,Tier-2,45-54,Mobile App
+CUST00007,2024-01-07,Bengaluru,South,Tier-1,55+,Mobile App
+CUST00008,2024-02-28,Lucknow,North,Tier-2,25-34,Web
+CUST00009,2024-03-16,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00010,2025-04-07,Kochi,South,Tier-2,35-44,Web
+CUST00011,2025-02-08,Pune,West,Tier-1,18-24,Mobile App
+CUST00012,2025-03-02,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00013,2024-12-17,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00014,2025-01-18,Jaipur,North,Tier-2,45-54,Web
+CUST00015,2025-04-30,Delhi,North,Tier-1,25-34,Web
+CUST00016,2025-04-03,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST00017,2024-06-19,Lucknow,North,Tier-2,25-34,Web
+CUST00018,2024-02-23,Kochi,South,Tier-2,25-34,Web
+CUST00019,2024-10-05,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00020,2024-09-11,Jaipur,North,Tier-2,45-54,Web
+CUST00021,2024-07-30,Pune,West,Tier-1,35-44,Flagship Store
+CUST00022,2024-06-23,Bengaluru,South,Tier-1,45-54,Web
+CUST00023,2025-03-16,Pune,West,Tier-1,18-24,Mobile App
+CUST00024,2025-02-07,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00025,2024-01-21,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00026,2024-02-08,Pune,West,Tier-1,45-54,Mobile App
+CUST00027,2024-03-15,Indore,Central,Tier-2,45-54,Web
+CUST00028,2024-08-03,Lucknow,North,Tier-2,45-54,Mobile App
+CUST00029,2024-11-12,Pune,West,Tier-1,25-34,Web
+CUST00030,2024-01-30,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST00031,2024-09-22,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00032,2025-04-08,Delhi,North,Tier-1,25-34,Mobile App
+CUST00033,2025-03-23,Lucknow,North,Tier-2,55+,Web
+CUST00034,2025-02-14,Lucknow,North,Tier-2,25-34,Web
+CUST00035,2024-01-19,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00036,2024-08-20,Jaipur,North,Tier-2,25-34,Web
+CUST00037,2025-02-01,Indore,Central,Tier-2,55+,Mobile App
+CUST00038,2025-01-13,Kochi,South,Tier-2,45-54,Flagship Store
+CUST00039,2024-07-30,Delhi,North,Tier-1,25-34,Web
+CUST00040,2024-05-28,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00041,2025-02-09,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00042,2025-02-22,Pune,West,Tier-1,45-54,Mobile App
+CUST00043,2024-02-10,Indore,Central,Tier-2,35-44,Web
+CUST00044,2024-03-21,Jaipur,North,Tier-2,25-34,Web
+CUST00045,2024-10-16,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00046,2025-01-31,Kochi,South,Tier-2,25-34,Web
+CUST00047,2024-02-22,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00048,2025-03-20,Jaipur,North,Tier-2,35-44,Web
+CUST00049,2025-05-06,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00050,2024-06-05,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST00051,2025-04-30,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00052,2024-08-04,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00053,2025-05-15,Hyderabad,South,Tier-1,25-34,Web
+CUST00054,2024-02-23,Indore,Central,Tier-2,35-44,Web
+CUST00055,2024-10-18,Mumbai,West,Tier-1,55+,Mobile App
+CUST00056,2024-11-25,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00057,2025-03-15,Indore,Central,Tier-2,55+,Mobile App
+CUST00058,2024-05-09,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00059,2024-10-09,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00060,2024-01-17,Bengaluru,South,Tier-1,25-34,Web
+CUST00061,2024-01-13,Pune,West,Tier-1,45-54,Web
+CUST00062,2025-03-07,Ahmedabad,West,Tier-2,25-34,Web
+CUST00063,2025-01-15,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00064,2025-04-21,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00065,2024-08-22,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00066,2024-02-18,Delhi,North,Tier-1,25-34,Web
+CUST00067,2024-02-19,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00068,2024-07-02,Indore,Central,Tier-2,25-34,Mobile App
+CUST00069,2025-02-04,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00070,2024-04-07,Kochi,South,Tier-2,25-34,Web
+CUST00071,2025-02-01,Pune,West,Tier-1,18-24,Web
+CUST00072,2025-01-31,Kochi,South,Tier-2,25-34,Web
+CUST00073,2024-04-25,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00074,2024-01-17,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00075,2024-06-14,Mumbai,West,Tier-1,18-24,Web
+CUST00076,2024-07-11,Pune,West,Tier-1,18-24,Mobile App
+CUST00077,2024-12-10,Bengaluru,South,Tier-1,18-24,Web
+CUST00078,2024-04-10,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00079,2024-02-17,Kochi,South,Tier-2,18-24,Web
+CUST00080,2025-05-15,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00081,2024-01-16,Lucknow,North,Tier-2,35-44,Web
+CUST00082,2025-03-19,Delhi,North,Tier-1,45-54,Mobile App
+CUST00083,2024-07-04,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00084,2024-03-28,Delhi,North,Tier-1,18-24,Flagship Store
+CUST00085,2025-04-11,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00086,2024-06-25,Delhi,North,Tier-1,18-24,Web
+CUST00087,2025-03-04,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST00088,2024-08-31,Kochi,South,Tier-2,45-54,Flagship Store
+CUST00089,2024-02-26,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00090,2024-04-20,Kochi,South,Tier-2,18-24,Web
+CUST00091,2025-04-07,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00092,2024-07-18,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00093,2024-02-11,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00094,2025-03-20,Mumbai,West,Tier-1,18-24,Web
+CUST00095,2024-08-25,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00096,2024-11-25,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00097,2025-02-12,Mumbai,West,Tier-1,35-44,Web
+CUST00098,2024-06-15,Bengaluru,South,Tier-1,25-34,Web
+CUST00099,2024-11-04,Pune,West,Tier-1,45-54,Flagship Store
+CUST00100,2024-03-26,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00101,2025-01-09,Delhi,North,Tier-1,18-24,Web
+CUST00102,2024-03-06,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00103,2024-08-29,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00104,2025-05-08,Pune,West,Tier-1,25-34,Mobile App
+CUST00105,2024-03-09,Jaipur,North,Tier-2,45-54,Mobile App
+CUST00106,2024-02-22,Pune,West,Tier-1,25-34,Flagship Store
+CUST00107,2025-01-09,Hyderabad,South,Tier-1,18-24,Web
+CUST00108,2024-03-14,Lucknow,North,Tier-2,35-44,Web
+CUST00109,2024-11-12,Delhi,North,Tier-1,25-34,Web
+CUST00110,2024-07-12,Lucknow,North,Tier-2,55+,Flagship Store
+CUST00111,2024-02-10,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00112,2024-01-07,Kochi,South,Tier-2,18-24,Web
+CUST00113,2025-01-14,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00114,2024-08-12,Lucknow,North,Tier-2,35-44,Web
+CUST00115,2024-01-09,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00116,2025-04-05,Pune,West,Tier-1,25-34,Web
+CUST00117,2025-03-06,Kochi,South,Tier-2,35-44,Flagship Store
+CUST00118,2024-02-15,Indore,Central,Tier-2,25-34,Mobile App
+CUST00119,2024-01-23,Indore,Central,Tier-2,25-34,Web
+CUST00120,2024-03-29,Pune,West,Tier-1,35-44,Web
+CUST00121,2024-07-17,Delhi,North,Tier-1,55+,Web
+CUST00122,2024-06-16,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00123,2025-02-03,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00124,2024-07-09,Jaipur,North,Tier-2,45-54,Web
+CUST00125,2025-01-09,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST00126,2024-10-26,Indore,Central,Tier-2,45-54,Web
+CUST00127,2024-12-29,Delhi,North,Tier-1,25-34,Mobile App
+CUST00128,2024-04-13,Hyderabad,South,Tier-1,25-34,Web
+CUST00129,2024-01-10,Delhi,North,Tier-1,55+,Mobile App
+CUST00130,2025-01-17,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00131,2024-10-06,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00132,2024-02-07,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00133,2024-06-27,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00134,2024-07-18,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00135,2024-04-24,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00136,2024-04-16,Indore,Central,Tier-2,25-34,Mobile App
+CUST00137,2024-10-31,Delhi,North,Tier-1,35-44,Mobile App
+CUST00138,2024-06-01,Pune,West,Tier-1,18-24,Mobile App
+CUST00139,2024-07-13,Delhi,North,Tier-1,18-24,Web
+CUST00140,2024-09-10,Bengaluru,South,Tier-1,55+,Mobile App
+CUST00141,2024-09-09,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00142,2025-03-24,Bengaluru,South,Tier-1,55+,Web
+CUST00143,2024-05-09,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00144,2024-06-04,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00145,2024-08-30,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00146,2025-03-31,Kochi,South,Tier-2,55+,Flagship Store
+CUST00147,2024-01-21,Kochi,South,Tier-2,55+,Mobile App
+CUST00148,2025-01-10,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00149,2024-04-26,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00150,2025-01-06,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00151,2024-08-12,Mumbai,West,Tier-1,25-34,Web
+CUST00152,2025-03-28,Jaipur,North,Tier-2,35-44,Web
+CUST00153,2024-12-08,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00154,2024-02-26,Mumbai,West,Tier-1,25-34,Web
+CUST00155,2024-06-16,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST00156,2024-10-15,Bengaluru,South,Tier-1,35-44,Web
+CUST00157,2025-01-05,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00158,2024-02-05,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00159,2024-02-03,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00160,2024-08-11,Delhi,North,Tier-1,25-34,Mobile App
+CUST00161,2024-05-04,Ahmedabad,West,Tier-2,35-44,Web
+CUST00162,2024-08-11,Lucknow,North,Tier-2,25-34,Web
+CUST00163,2024-04-06,Lucknow,North,Tier-2,25-34,Web
+CUST00164,2024-11-04,Pune,West,Tier-1,18-24,Flagship Store
+CUST00165,2025-05-13,Bengaluru,South,Tier-1,25-34,Web
+CUST00166,2024-03-10,Indore,Central,Tier-2,25-34,Mobile App
+CUST00167,2024-01-21,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00168,2025-03-20,Delhi,North,Tier-1,25-34,Web
+CUST00169,2024-12-30,Jaipur,North,Tier-2,35-44,Web
+CUST00170,2024-04-20,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00171,2024-06-25,Hyderabad,South,Tier-1,35-44,Web
+CUST00172,2024-12-07,Delhi,North,Tier-1,18-24,Web
+CUST00173,2024-05-01,Hyderabad,South,Tier-1,45-54,Web
+CUST00174,2024-02-12,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00175,2024-02-28,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00176,2024-01-27,Kochi,South,Tier-2,18-24,Web
+CUST00177,2025-04-03,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00178,2024-10-21,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00179,2024-01-12,Pune,West,Tier-1,25-34,Web
+CUST00180,2024-10-10,Kochi,South,Tier-2,25-34,Web
+CUST00181,2024-10-11,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00182,2024-08-31,Indore,Central,Tier-2,25-34,Web
+CUST00183,2024-02-12,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00184,2025-01-22,Kochi,South,Tier-2,25-34,Mobile App
+CUST00185,2024-02-24,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00186,2024-09-03,Bengaluru,South,Tier-1,25-34,Web
+CUST00187,2024-07-16,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST00188,2024-07-20,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00189,2024-06-01,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00190,2024-12-20,Delhi,North,Tier-1,25-34,Web
+CUST00191,2024-09-14,Delhi,North,Tier-1,25-34,Mobile App
+CUST00192,2025-03-05,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00193,2025-05-06,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00194,2024-05-12,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST00195,2024-02-05,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00196,2024-04-16,Kochi,South,Tier-2,35-44,Mobile App
+CUST00197,2024-08-30,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00198,2024-03-21,Pune,West,Tier-1,45-54,Web
+CUST00199,2024-03-03,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00200,2025-04-06,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00201,2024-09-30,Jaipur,North,Tier-2,18-24,Web
+CUST00202,2024-12-26,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00203,2024-03-20,Jaipur,North,Tier-2,25-34,Web
+CUST00204,2025-03-18,Mumbai,West,Tier-1,18-24,Web
+CUST00205,2024-11-13,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00206,2025-03-31,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00207,2024-07-31,Pune,West,Tier-1,35-44,Flagship Store
+CUST00208,2025-01-27,Indore,Central,Tier-2,18-24,Web
+CUST00209,2024-06-09,Kochi,South,Tier-2,55+,Web
+CUST00210,2025-03-30,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00211,2024-07-12,Bengaluru,South,Tier-1,55+,Mobile App
+CUST00212,2024-05-13,Kochi,South,Tier-2,25-34,Web
+CUST00213,2024-06-22,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00214,2024-08-25,Mumbai,West,Tier-1,25-34,Web
+CUST00215,2024-08-28,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00216,2024-06-23,Pune,West,Tier-1,25-34,Flagship Store
+CUST00217,2025-01-27,Kochi,South,Tier-2,25-34,Web
+CUST00218,2025-03-28,Lucknow,North,Tier-2,55+,Web
+CUST00219,2025-04-01,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00220,2025-03-29,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00221,2025-04-10,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00222,2025-03-01,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00223,2024-06-07,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST00224,2024-11-09,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00225,2024-09-13,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00226,2024-12-25,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00227,2024-11-21,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00228,2024-01-13,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00229,2024-08-31,Lucknow,North,Tier-2,25-34,Web
+CUST00230,2024-11-29,Delhi,North,Tier-1,18-24,Mobile App
+CUST00231,2024-11-03,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00232,2024-11-12,Delhi,North,Tier-1,25-34,Mobile App
+CUST00233,2024-05-09,Delhi,North,Tier-1,35-44,Mobile App
+CUST00234,2024-07-20,Pune,West,Tier-1,35-44,Web
+CUST00235,2024-02-14,Indore,Central,Tier-2,45-54,Flagship Store
+CUST00236,2025-05-14,Delhi,North,Tier-1,18-24,Web
+CUST00237,2024-07-25,Pune,West,Tier-1,18-24,Mobile App
+CUST00238,2024-02-26,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00239,2024-06-14,Indore,Central,Tier-2,25-34,Mobile App
+CUST00240,2024-08-19,Indore,Central,Tier-2,45-54,Mobile App
+CUST00241,2024-09-08,Delhi,North,Tier-1,25-34,Mobile App
+CUST00242,2024-03-16,Hyderabad,South,Tier-1,35-44,Web
+CUST00243,2024-04-26,Delhi,North,Tier-1,25-34,Web
+CUST00244,2025-03-15,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00245,2025-03-09,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00246,2024-11-06,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00247,2025-03-22,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00248,2024-06-22,Jaipur,North,Tier-2,35-44,Web
+CUST00249,2024-12-29,Kochi,South,Tier-2,25-34,Mobile App
+CUST00250,2024-05-12,Kochi,South,Tier-2,35-44,Flagship Store
+CUST00251,2024-03-21,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00252,2025-04-14,Indore,Central,Tier-2,25-34,Web
+CUST00253,2025-04-09,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00254,2024-04-24,Kochi,South,Tier-2,35-44,Web
+CUST00255,2025-01-20,Kochi,South,Tier-2,35-44,Web
+CUST00256,2024-05-27,Bengaluru,South,Tier-1,35-44,Web
+CUST00257,2024-10-30,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00258,2024-01-25,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00259,2024-08-21,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00260,2024-07-15,Kochi,South,Tier-2,25-34,Mobile App
+CUST00261,2024-09-13,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00262,2025-03-14,Bengaluru,South,Tier-1,18-24,Web
+CUST00263,2025-01-04,Indore,Central,Tier-2,25-34,Web
+CUST00264,2025-05-01,Kochi,South,Tier-2,18-24,Mobile App
+CUST00265,2025-04-27,Delhi,North,Tier-1,35-44,Web
+CUST00266,2024-08-01,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00267,2024-02-06,Indore,Central,Tier-2,18-24,Web
+CUST00268,2024-07-04,Indore,Central,Tier-2,25-34,Mobile App
+CUST00269,2025-04-11,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00270,2025-01-18,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00271,2024-08-17,Delhi,North,Tier-1,25-34,Web
+CUST00272,2024-10-17,Jaipur,North,Tier-2,55+,Web
+CUST00273,2024-03-08,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00274,2025-02-11,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST00275,2024-10-09,Pune,West,Tier-1,45-54,Web
+CUST00276,2025-03-18,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00277,2024-10-27,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST00278,2024-05-19,Jaipur,North,Tier-2,55+,Mobile App
+CUST00279,2024-06-28,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00280,2024-05-20,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00281,2024-07-03,Lucknow,North,Tier-2,25-34,Web
+CUST00282,2024-10-28,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00283,2024-03-12,Lucknow,North,Tier-2,18-24,Web
+CUST00284,2025-01-16,Bengaluru,South,Tier-1,25-34,Web
+CUST00285,2024-09-09,Pune,West,Tier-1,25-34,Web
+CUST00286,2024-11-27,Mumbai,West,Tier-1,18-24,Web
+CUST00287,2025-04-13,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00288,2024-09-19,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00289,2024-05-01,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00290,2024-02-25,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00291,2024-12-31,Delhi,North,Tier-1,18-24,Web
+CUST00292,2024-04-12,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00293,2024-06-29,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00294,2024-09-13,Delhi,North,Tier-1,35-44,Mobile App
+CUST00295,2024-10-15,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00296,2024-07-30,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00297,2024-01-17,Pune,West,Tier-1,35-44,Mobile App
+CUST00298,2025-04-13,Kochi,South,Tier-2,55+,Flagship Store
+CUST00299,2024-02-22,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00300,2025-04-28,Ahmedabad,West,Tier-2,25-34,Web
+CUST00301,2024-03-14,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00302,2024-03-12,Delhi,North,Tier-1,25-34,Mobile App
+CUST00303,2024-08-19,Jaipur,North,Tier-2,18-24,Web
+CUST00304,2024-10-22,Bengaluru,South,Tier-1,35-44,Web
+CUST00305,2024-05-09,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST00306,2024-03-22,Kochi,South,Tier-2,35-44,Web
+CUST00307,2025-02-04,Delhi,North,Tier-1,25-34,Web
+CUST00308,2024-05-29,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00309,2025-02-08,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00310,2024-07-25,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST00311,2024-08-04,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00312,2024-04-10,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00313,2024-04-05,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00314,2024-12-10,Pune,West,Tier-1,25-34,Mobile App
+CUST00315,2024-07-02,Lucknow,North,Tier-2,18-24,Web
+CUST00316,2025-03-25,Pune,West,Tier-1,25-34,Mobile App
+CUST00317,2025-04-17,Bengaluru,South,Tier-1,25-34,Web
+CUST00318,2024-07-29,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00319,2025-04-10,Kochi,South,Tier-2,18-24,Web
+CUST00320,2024-08-18,Delhi,North,Tier-1,55+,Web
+CUST00321,2024-03-05,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST00322,2024-08-21,Pune,West,Tier-1,25-34,Web
+CUST00323,2025-04-28,Bengaluru,South,Tier-1,35-44,Web
+CUST00324,2025-04-29,Delhi,North,Tier-1,25-34,Mobile App
+CUST00325,2025-04-25,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST00326,2025-04-20,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00327,2024-10-04,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00328,2024-08-10,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00329,2024-11-24,Indore,Central,Tier-2,45-54,Web
+CUST00330,2025-01-26,Bengaluru,South,Tier-1,25-34,Web
+CUST00331,2024-04-30,Kochi,South,Tier-2,35-44,Mobile App
+CUST00332,2025-01-24,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00333,2024-12-17,Mumbai,West,Tier-1,25-34,Web
+CUST00334,2024-03-27,Lucknow,North,Tier-2,45-54,Mobile App
+CUST00335,2024-02-25,Delhi,North,Tier-1,35-44,Web
+CUST00336,2024-11-10,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00337,2025-02-12,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00338,2024-06-07,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00339,2024-10-10,Delhi,North,Tier-1,25-34,Mobile App
+CUST00340,2024-06-09,Kochi,South,Tier-2,35-44,Mobile App
+CUST00341,2025-03-27,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00342,2024-08-30,Pune,West,Tier-1,25-34,Web
+CUST00343,2024-04-27,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00344,2024-12-04,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00345,2024-09-02,Delhi,North,Tier-1,35-44,Mobile App
+CUST00346,2024-10-25,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00347,2025-02-22,Lucknow,North,Tier-2,25-34,Web
+CUST00348,2024-10-26,Kochi,South,Tier-2,18-24,Mobile App
+CUST00349,2025-01-27,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00350,2024-09-12,Jaipur,North,Tier-2,25-34,Web
+CUST00351,2024-11-26,Hyderabad,South,Tier-1,25-34,Web
+CUST00352,2024-02-06,Delhi,North,Tier-1,18-24,Mobile App
+CUST00353,2025-03-11,Kochi,South,Tier-2,25-34,Mobile App
+CUST00354,2024-08-23,Delhi,North,Tier-1,18-24,Web
+CUST00355,2024-10-26,Hyderabad,South,Tier-1,35-44,Web
+CUST00356,2024-05-24,Delhi,North,Tier-1,18-24,Flagship Store
+CUST00357,2024-02-09,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00358,2025-03-23,Indore,Central,Tier-2,45-54,Web
+CUST00359,2024-05-05,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00360,2024-02-15,Pune,West,Tier-1,55+,Web
+CUST00361,2025-03-01,Pune,West,Tier-1,25-34,Web
+CUST00362,2024-10-06,Hyderabad,South,Tier-1,25-34,Web
+CUST00363,2024-03-18,Ahmedabad,West,Tier-2,35-44,Web
+CUST00364,2024-07-06,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST00365,2025-02-23,Kochi,South,Tier-2,25-34,Web
+CUST00366,2024-12-31,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00367,2024-02-27,Pune,West,Tier-1,18-24,Flagship Store
+CUST00368,2024-04-23,Mumbai,West,Tier-1,35-44,Web
+CUST00369,2024-05-01,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00370,2024-06-29,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00371,2025-05-02,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00372,2024-12-07,Kochi,South,Tier-2,45-54,Mobile App
+CUST00373,2024-07-07,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00374,2024-02-28,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00375,2024-06-05,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00376,2024-07-22,Pune,West,Tier-1,35-44,Web
+CUST00377,2024-07-17,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00378,2025-02-09,Pune,West,Tier-1,25-34,Mobile App
+CUST00379,2025-02-06,Kochi,South,Tier-2,55+,Mobile App
+CUST00380,2024-12-15,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST00381,2025-03-15,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00382,2025-03-10,Kochi,South,Tier-2,18-24,Mobile App
+CUST00383,2024-06-03,Bengaluru,South,Tier-1,18-24,Web
+CUST00384,2024-07-31,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00385,2024-06-13,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00386,2024-09-23,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00387,2024-09-14,Kochi,South,Tier-2,25-34,Web
+CUST00388,2024-08-30,Mumbai,West,Tier-1,35-44,Web
+CUST00389,2024-07-28,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00390,2025-02-20,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00391,2025-03-18,Bengaluru,South,Tier-1,25-34,Web
+CUST00392,2024-07-07,Jaipur,North,Tier-2,25-34,Web
+CUST00393,2024-09-14,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00394,2024-01-07,Lucknow,North,Tier-2,35-44,Web
+CUST00395,2024-02-16,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00396,2024-10-12,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00397,2024-01-22,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST00398,2024-05-01,Delhi,North,Tier-1,25-34,Mobile App
+CUST00399,2024-03-12,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST00400,2024-04-30,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00401,2024-04-04,Bengaluru,South,Tier-1,25-34,Web
+CUST00402,2024-06-04,Kochi,South,Tier-2,35-44,Web
+CUST00403,2025-02-15,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00404,2024-12-11,Delhi,North,Tier-1,25-34,Web
+CUST00405,2024-11-08,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST00406,2024-04-01,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00407,2025-01-03,Indore,Central,Tier-2,55+,Web
+CUST00408,2024-11-14,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00409,2024-05-28,Mumbai,West,Tier-1,25-34,Web
+CUST00410,2024-06-22,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00411,2025-03-11,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00412,2024-05-26,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00413,2024-10-27,Hyderabad,South,Tier-1,35-44,Web
+CUST00414,2025-01-02,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00415,2024-01-25,Lucknow,North,Tier-2,18-24,Web
+CUST00416,2024-05-02,Jaipur,North,Tier-2,35-44,Web
+CUST00417,2024-05-30,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00418,2024-02-10,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00419,2025-05-08,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00420,2024-11-10,Delhi,North,Tier-1,45-54,Flagship Store
+CUST00421,2024-08-03,Mumbai,West,Tier-1,25-34,Web
+CUST00422,2024-04-20,Pune,West,Tier-1,18-24,Mobile App
+CUST00423,2024-10-19,Indore,Central,Tier-2,35-44,Mobile App
+CUST00424,2025-01-20,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST00425,2024-02-22,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00426,2024-06-08,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST00427,2025-03-08,Hyderabad,South,Tier-1,25-34,Web
+CUST00428,2024-03-23,Delhi,North,Tier-1,25-34,Mobile App
+CUST00429,2024-08-04,Pune,West,Tier-1,18-24,Flagship Store
+CUST00430,2025-03-25,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00431,2024-09-19,Lucknow,North,Tier-2,18-24,Web
+CUST00432,2024-01-07,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00433,2024-07-06,Kochi,South,Tier-2,25-34,Mobile App
+CUST00434,2024-02-20,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00435,2024-05-14,Pune,West,Tier-1,25-34,Web
+CUST00436,2024-10-17,Pune,West,Tier-1,25-34,Flagship Store
+CUST00437,2024-09-11,Delhi,North,Tier-1,35-44,Mobile App
+CUST00438,2025-05-14,Mumbai,West,Tier-1,45-54,Web
+CUST00439,2024-06-16,Lucknow,North,Tier-2,25-34,Web
+CUST00440,2024-10-12,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST00441,2025-02-17,Delhi,North,Tier-1,18-24,Mobile App
+CUST00442,2024-02-29,Pune,West,Tier-1,25-34,Web
+CUST00443,2024-07-22,Pune,West,Tier-1,25-34,Mobile App
+CUST00444,2024-07-15,Indore,Central,Tier-2,25-34,Mobile App
+CUST00445,2024-08-12,Kochi,South,Tier-2,45-54,Web
+CUST00446,2024-10-07,Kochi,South,Tier-2,25-34,Mobile App
+CUST00447,2024-02-13,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00448,2024-06-28,Pune,West,Tier-1,18-24,Mobile App
+CUST00449,2025-03-05,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00450,2025-03-25,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00451,2024-04-30,Indore,Central,Tier-2,35-44,Web
+CUST00452,2024-10-25,Bengaluru,South,Tier-1,18-24,Web
+CUST00453,2024-02-25,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00454,2024-01-27,Indore,Central,Tier-2,45-54,Flagship Store
+CUST00455,2025-04-16,Mumbai,West,Tier-1,35-44,Web
+CUST00456,2024-06-08,Mumbai,West,Tier-1,25-34,Web
+CUST00457,2024-06-07,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00458,2024-11-27,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00459,2024-08-31,Bengaluru,South,Tier-1,25-34,Web
+CUST00460,2024-09-07,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00461,2024-04-02,Kochi,South,Tier-2,25-34,Mobile App
+CUST00462,2025-01-26,Indore,Central,Tier-2,45-54,Mobile App
+CUST00463,2024-03-04,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00464,2024-12-11,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00465,2024-05-01,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00466,2024-07-23,Bengaluru,South,Tier-1,35-44,Web
+CUST00467,2025-04-25,Indore,Central,Tier-2,35-44,Web
+CUST00468,2025-02-07,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00469,2024-02-11,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00470,2025-01-24,Delhi,North,Tier-1,25-34,Mobile App
+CUST00471,2024-07-12,Kochi,South,Tier-2,25-34,Web
+CUST00472,2025-01-25,Indore,Central,Tier-2,45-54,Web
+CUST00473,2024-03-26,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00474,2025-03-12,Kochi,South,Tier-2,25-34,Mobile App
+CUST00475,2024-09-29,Indore,Central,Tier-2,55+,Mobile App
+CUST00476,2025-04-25,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00477,2024-08-22,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00478,2024-04-06,Indore,Central,Tier-2,25-34,Mobile App
+CUST00479,2024-04-24,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00480,2024-04-07,Hyderabad,South,Tier-1,25-34,Web
+CUST00481,2024-04-25,Indore,Central,Tier-2,45-54,Mobile App
+CUST00482,2024-08-30,Delhi,North,Tier-1,25-34,Mobile App
+CUST00483,2025-02-08,Jaipur,North,Tier-2,18-24,Web
+CUST00484,2025-03-17,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00485,2025-01-03,Indore,Central,Tier-2,25-34,Web
+CUST00486,2025-01-13,Indore,Central,Tier-2,55+,Mobile App
+CUST00487,2025-01-10,Indore,Central,Tier-2,18-24,Web
+CUST00488,2025-05-07,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00489,2025-01-02,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00490,2024-06-12,Pune,West,Tier-1,25-34,Mobile App
+CUST00491,2024-08-28,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00492,2024-08-09,Kochi,South,Tier-2,25-34,Mobile App
+CUST00493,2024-10-08,Delhi,North,Tier-1,45-54,Mobile App
+CUST00494,2024-07-11,Delhi,North,Tier-1,35-44,Web
+CUST00495,2024-12-30,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST00496,2024-05-31,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00497,2024-08-09,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00498,2025-04-15,Mumbai,West,Tier-1,18-24,Web
+CUST00499,2024-12-06,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00500,2024-12-15,Pune,West,Tier-1,18-24,Web
+CUST00501,2024-05-06,Pune,West,Tier-1,25-34,Flagship Store
+CUST00502,2025-03-30,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00503,2024-10-14,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00504,2024-12-07,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00505,2024-01-05,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST00506,2024-10-09,Bengaluru,South,Tier-1,25-34,Web
+CUST00507,2025-03-22,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00508,2024-01-13,Lucknow,North,Tier-2,25-34,Web
+CUST00509,2025-05-04,Lucknow,North,Tier-2,25-34,Web
+CUST00510,2024-09-11,Kochi,South,Tier-2,25-34,Mobile App
+CUST00511,2024-12-26,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00512,2024-12-14,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00513,2024-04-20,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST00514,2025-01-05,Kochi,South,Tier-2,25-34,Web
+CUST00515,2024-07-11,Mumbai,West,Tier-1,35-44,Web
+CUST00516,2024-10-05,Indore,Central,Tier-2,25-34,Mobile App
+CUST00517,2024-06-29,Pune,West,Tier-1,35-44,Flagship Store
+CUST00518,2024-10-31,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00519,2024-01-28,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00520,2025-01-29,Pune,West,Tier-1,35-44,Mobile App
+CUST00521,2024-01-10,Mumbai,West,Tier-1,18-24,Mobile App
+CUST00522,2024-11-13,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00523,2024-09-07,Indore,Central,Tier-2,18-24,Web
+CUST00524,2024-06-18,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00525,2025-04-26,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00526,2024-12-18,Delhi,North,Tier-1,35-44,Mobile App
+CUST00527,2024-05-23,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00528,2024-08-23,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00529,2024-06-03,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00530,2024-09-01,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00531,2024-08-22,Pune,West,Tier-1,18-24,Mobile App
+CUST00532,2025-05-14,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00533,2024-08-31,Indore,Central,Tier-2,25-34,Mobile App
+CUST00534,2025-01-31,Indore,Central,Tier-2,35-44,Mobile App
+CUST00535,2025-05-14,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00536,2024-01-28,Kochi,South,Tier-2,35-44,Mobile App
+CUST00537,2024-07-02,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00538,2024-05-31,Mumbai,West,Tier-1,45-54,Web
+CUST00539,2024-02-17,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00540,2025-01-12,Delhi,North,Tier-1,18-24,Web
+CUST00541,2024-05-27,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00542,2024-02-01,Delhi,North,Tier-1,35-44,Mobile App
+CUST00543,2024-03-27,Hyderabad,South,Tier-1,18-24,Web
+CUST00544,2024-02-25,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00545,2024-08-12,Indore,Central,Tier-2,35-44,Mobile App
+CUST00546,2025-03-15,Jaipur,North,Tier-2,55+,Mobile App
+CUST00547,2025-03-20,Lucknow,North,Tier-2,25-34,Web
+CUST00548,2024-07-16,Mumbai,West,Tier-1,45-54,Web
+CUST00549,2024-01-20,Lucknow,North,Tier-2,25-34,Web
+CUST00550,2024-01-26,Mumbai,West,Tier-1,18-24,Web
+CUST00551,2024-11-18,Lucknow,North,Tier-2,18-24,Web
+CUST00552,2024-11-05,Lucknow,North,Tier-2,35-44,Web
+CUST00553,2024-03-13,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00554,2025-04-28,Jaipur,North,Tier-2,35-44,Web
+CUST00555,2024-01-24,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00556,2024-10-04,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00557,2024-08-12,Bengaluru,South,Tier-1,25-34,Web
+CUST00558,2024-11-14,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST00559,2025-01-25,Pune,West,Tier-1,18-24,Mobile App
+CUST00560,2025-05-08,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST00561,2024-05-07,Bengaluru,South,Tier-1,35-44,Web
+CUST00562,2025-04-13,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00563,2024-09-16,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00564,2024-10-19,Delhi,North,Tier-1,35-44,Mobile App
+CUST00565,2024-06-13,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00566,2024-04-28,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00567,2025-03-05,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00568,2025-02-01,Lucknow,North,Tier-2,25-34,Web
+CUST00569,2024-05-27,Delhi,North,Tier-1,45-54,Mobile App
+CUST00570,2024-07-10,Ahmedabad,West,Tier-2,18-24,Web
+CUST00571,2024-06-06,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST00572,2025-04-24,Kochi,South,Tier-2,45-54,Flagship Store
+CUST00573,2025-02-18,Bengaluru,South,Tier-1,25-34,Web
+CUST00574,2024-07-13,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00575,2024-04-22,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00576,2025-01-26,Pune,West,Tier-1,35-44,Flagship Store
+CUST00577,2024-12-06,Delhi,North,Tier-1,25-34,Mobile App
+CUST00578,2024-08-27,Hyderabad,South,Tier-1,25-34,Web
+CUST00579,2024-10-26,Delhi,North,Tier-1,45-54,Mobile App
+CUST00580,2024-08-04,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00581,2024-02-04,Jaipur,North,Tier-2,55+,Web
+CUST00582,2024-09-23,Hyderabad,South,Tier-1,25-34,Web
+CUST00583,2024-06-05,Bengaluru,South,Tier-1,25-34,Web
+CUST00584,2024-04-16,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00585,2025-03-17,Lucknow,North,Tier-2,25-34,Web
+CUST00586,2024-01-08,Lucknow,North,Tier-2,18-24,Web
+CUST00587,2024-06-08,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST00588,2024-02-06,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00589,2025-04-30,Hyderabad,South,Tier-1,25-34,Web
+CUST00590,2025-01-01,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00591,2024-09-18,Indore,Central,Tier-2,18-24,Web
+CUST00592,2024-04-09,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST00593,2025-03-20,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00594,2024-06-10,Mumbai,West,Tier-1,25-34,Web
+CUST00595,2025-02-15,Lucknow,North,Tier-2,25-34,Web
+CUST00596,2025-02-16,Pune,West,Tier-1,45-54,Mobile App
+CUST00597,2025-01-05,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00598,2024-09-30,Pune,West,Tier-1,35-44,Mobile App
+CUST00599,2024-10-12,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00600,2024-01-27,Pune,West,Tier-1,35-44,Mobile App
+CUST00601,2024-05-02,Jaipur,North,Tier-2,18-24,Web
+CUST00602,2024-06-08,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00603,2025-02-27,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00604,2024-11-09,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST00605,2024-09-28,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00606,2024-06-21,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00607,2024-01-15,Kochi,South,Tier-2,18-24,Mobile App
+CUST00608,2024-09-23,Bengaluru,South,Tier-1,45-54,Web
+CUST00609,2024-07-24,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00610,2024-10-14,Bengaluru,South,Tier-1,35-44,Web
+CUST00611,2024-04-07,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00612,2024-05-21,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00613,2024-10-08,Delhi,North,Tier-1,35-44,Web
+CUST00614,2025-01-04,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00615,2024-07-02,Bengaluru,South,Tier-1,35-44,Web
+CUST00616,2024-02-16,Indore,Central,Tier-2,25-34,Mobile App
+CUST00617,2024-10-20,Delhi,North,Tier-1,18-24,Web
+CUST00618,2024-06-05,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00619,2025-04-23,Ahmedabad,West,Tier-2,45-54,Web
+CUST00620,2024-05-31,Pune,West,Tier-1,18-24,Mobile App
+CUST00621,2025-02-13,Pune,West,Tier-1,35-44,Web
+CUST00622,2025-02-23,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00623,2024-01-25,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST00624,2025-03-01,Indore,Central,Tier-2,45-54,Mobile App
+CUST00625,2025-02-09,Hyderabad,South,Tier-1,25-34,Web
+CUST00626,2024-07-16,Kochi,South,Tier-2,35-44,Web
+CUST00627,2024-12-12,Pune,West,Tier-1,18-24,Web
+CUST00628,2024-04-25,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00629,2025-03-17,Pune,West,Tier-1,45-54,Web
+CUST00630,2024-03-06,Bengaluru,South,Tier-1,25-34,Web
+CUST00631,2025-03-07,Mumbai,West,Tier-1,25-34,Web
+CUST00632,2024-10-11,Delhi,North,Tier-1,45-54,Mobile App
+CUST00633,2025-03-26,Ahmedabad,West,Tier-2,25-34,Web
+CUST00634,2025-01-25,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00635,2024-03-03,Kochi,South,Tier-2,25-34,Web
+CUST00636,2024-03-11,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00637,2024-07-29,Lucknow,North,Tier-2,25-34,Web
+CUST00638,2024-05-20,Indore,Central,Tier-2,55+,Mobile App
+CUST00639,2025-05-06,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST00640,2024-12-10,Kochi,South,Tier-2,18-24,Web
+CUST00641,2024-02-08,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00642,2025-02-03,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00643,2024-12-21,Pune,West,Tier-1,25-34,Flagship Store
+CUST00644,2024-06-01,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST00645,2024-02-04,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00646,2025-01-26,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST00647,2025-04-25,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00648,2025-03-22,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00649,2025-05-04,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00650,2024-06-04,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00651,2024-02-01,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00652,2024-02-25,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00653,2024-05-13,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00654,2024-11-28,Delhi,North,Tier-1,35-44,Web
+CUST00655,2024-02-27,Lucknow,North,Tier-2,25-34,Web
+CUST00656,2024-08-11,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST00657,2024-02-23,Lucknow,North,Tier-2,45-54,Web
+CUST00658,2025-03-09,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00659,2024-07-05,Mumbai,West,Tier-1,18-24,Web
+CUST00660,2025-03-07,Indore,Central,Tier-2,25-34,Web
+CUST00661,2024-09-10,Kochi,South,Tier-2,45-54,Flagship Store
+CUST00662,2025-04-16,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00663,2025-04-15,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00664,2024-05-04,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00665,2024-09-12,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST00666,2025-05-05,Indore,Central,Tier-2,35-44,Flagship Store
+CUST00667,2024-06-11,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00668,2025-01-24,Delhi,North,Tier-1,18-24,Mobile App
+CUST00669,2024-10-25,Delhi,North,Tier-1,35-44,Mobile App
+CUST00670,2025-02-02,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00671,2024-03-03,Jaipur,North,Tier-2,18-24,Web
+CUST00672,2025-04-02,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00673,2025-03-15,Pune,West,Tier-1,18-24,Web
+CUST00674,2025-04-24,Pune,West,Tier-1,25-34,Web
+CUST00675,2024-11-17,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00676,2024-07-07,Ahmedabad,West,Tier-2,25-34,Web
+CUST00677,2024-07-29,Lucknow,North,Tier-2,25-34,Web
+CUST00678,2024-02-22,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00679,2024-03-14,Indore,Central,Tier-2,25-34,Mobile App
+CUST00680,2024-06-12,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST00681,2024-03-24,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00682,2024-02-10,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00683,2024-11-20,Indore,Central,Tier-2,25-34,Web
+CUST00684,2024-04-11,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00685,2025-03-24,Delhi,North,Tier-1,25-34,Mobile App
+CUST00686,2024-07-20,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00687,2024-11-30,Lucknow,North,Tier-2,18-24,Web
+CUST00688,2024-06-21,Indore,Central,Tier-2,25-34,Web
+CUST00689,2025-04-24,Delhi,North,Tier-1,18-24,Flagship Store
+CUST00690,2024-11-01,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00691,2024-10-10,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00692,2025-04-20,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST00693,2025-03-20,Lucknow,North,Tier-2,25-34,Web
+CUST00694,2025-03-20,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00695,2024-10-07,Pune,West,Tier-1,25-34,Mobile App
+CUST00696,2024-05-22,Delhi,North,Tier-1,18-24,Mobile App
+CUST00697,2024-05-27,Delhi,North,Tier-1,55+,Web
+CUST00698,2025-01-22,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00699,2025-02-12,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST00700,2025-01-08,Hyderabad,South,Tier-1,35-44,Web
+CUST00701,2025-04-26,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00702,2025-03-18,Hyderabad,South,Tier-1,35-44,Web
+CUST00703,2024-05-05,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00704,2024-02-04,Lucknow,North,Tier-2,45-54,Web
+CUST00705,2025-01-09,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00706,2024-05-18,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00707,2025-02-22,Mumbai,West,Tier-1,45-54,Mobile App
+CUST00708,2024-12-12,Kochi,South,Tier-2,18-24,Web
+CUST00709,2024-10-05,Kochi,South,Tier-2,35-44,Mobile App
+CUST00710,2024-01-17,Kochi,South,Tier-2,25-34,Mobile App
+CUST00711,2024-10-12,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00712,2024-07-31,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00713,2024-10-31,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST00714,2024-05-06,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST00715,2025-04-12,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00716,2024-04-08,Delhi,North,Tier-1,35-44,Mobile App
+CUST00717,2024-08-03,Pune,West,Tier-1,35-44,Web
+CUST00718,2024-05-30,Pune,West,Tier-1,35-44,Web
+CUST00719,2024-02-04,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00720,2024-02-29,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00721,2024-02-10,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00722,2024-05-24,Hyderabad,South,Tier-1,35-44,Web
+CUST00723,2024-06-25,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00724,2024-08-07,Jaipur,North,Tier-2,25-34,Web
+CUST00725,2024-05-25,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00726,2024-01-12,Delhi,North,Tier-1,35-44,Web
+CUST00727,2024-02-24,Indore,Central,Tier-2,35-44,Mobile App
+CUST00728,2025-01-15,Pune,West,Tier-1,35-44,Web
+CUST00729,2024-08-07,Kochi,South,Tier-2,45-54,Web
+CUST00730,2024-08-23,Pune,West,Tier-1,25-34,Mobile App
+CUST00731,2025-04-26,Delhi,North,Tier-1,25-34,Mobile App
+CUST00732,2025-04-27,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST00733,2024-04-16,Pune,West,Tier-1,45-54,Flagship Store
+CUST00734,2024-10-10,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00735,2024-10-10,Jaipur,North,Tier-2,35-44,Web
+CUST00736,2025-04-18,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00737,2024-11-12,Ahmedabad,West,Tier-2,35-44,Web
+CUST00738,2024-06-23,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00739,2025-02-11,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00740,2024-04-09,Hyderabad,South,Tier-1,25-34,Web
+CUST00741,2024-02-20,Indore,Central,Tier-2,45-54,Web
+CUST00742,2024-06-18,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00743,2024-11-19,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00744,2024-07-10,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST00745,2025-04-20,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00746,2024-06-18,Pune,West,Tier-1,45-54,Flagship Store
+CUST00747,2024-03-15,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00748,2025-01-23,Pune,West,Tier-1,25-34,Web
+CUST00749,2025-03-18,Bengaluru,South,Tier-1,55+,Web
+CUST00750,2024-04-24,Pune,West,Tier-1,25-34,Mobile App
+CUST00751,2025-03-03,Indore,Central,Tier-2,25-34,Mobile App
+CUST00752,2024-07-03,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00753,2024-01-20,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00754,2024-08-28,Bengaluru,South,Tier-1,18-24,Web
+CUST00755,2025-01-25,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00756,2024-12-28,Mumbai,West,Tier-1,35-44,Web
+CUST00757,2024-06-01,Bengaluru,South,Tier-1,25-34,Web
+CUST00758,2024-10-20,Delhi,North,Tier-1,25-34,Mobile App
+CUST00759,2025-01-09,Mumbai,West,Tier-1,18-24,Web
+CUST00760,2024-08-16,Jaipur,North,Tier-2,45-54,Mobile App
+CUST00761,2024-07-30,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00762,2024-06-01,Mumbai,West,Tier-1,55+,Mobile App
+CUST00763,2024-08-18,Indore,Central,Tier-2,25-34,Web
+CUST00764,2024-12-08,Delhi,North,Tier-1,18-24,Web
+CUST00765,2024-07-01,Bengaluru,South,Tier-1,45-54,Web
+CUST00766,2025-01-13,Bengaluru,South,Tier-1,45-54,Web
+CUST00767,2025-05-13,Jaipur,North,Tier-2,55+,Web
+CUST00768,2025-02-21,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST00769,2024-06-06,Lucknow,North,Tier-2,35-44,Web
+CUST00770,2025-03-27,Hyderabad,South,Tier-1,35-44,Web
+CUST00771,2025-02-17,Hyderabad,South,Tier-1,55+,Flagship Store
+CUST00772,2024-03-21,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00773,2024-01-27,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00774,2024-09-07,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00775,2024-04-24,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00776,2024-01-18,Ahmedabad,West,Tier-2,45-54,Web
+CUST00777,2024-10-01,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00778,2024-08-01,Indore,Central,Tier-2,25-34,Web
+CUST00779,2024-11-23,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00780,2024-02-26,Hyderabad,South,Tier-1,25-34,Web
+CUST00781,2024-07-06,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00782,2024-02-14,Lucknow,North,Tier-2,35-44,Web
+CUST00783,2025-04-25,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST00784,2024-07-03,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00785,2024-06-19,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00786,2024-12-13,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00787,2024-11-23,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00788,2024-12-13,Mumbai,West,Tier-1,35-44,Web
+CUST00789,2024-04-27,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00790,2024-12-09,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00791,2024-07-20,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00792,2024-11-12,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST00793,2024-08-26,Ahmedabad,West,Tier-2,25-34,Web
+CUST00794,2024-03-23,Pune,West,Tier-1,35-44,Flagship Store
+CUST00795,2024-03-18,Delhi,North,Tier-1,18-24,Mobile App
+CUST00796,2024-04-02,Indore,Central,Tier-2,25-34,Web
+CUST00797,2024-09-18,Pune,West,Tier-1,25-34,Web
+CUST00798,2024-11-25,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00799,2024-06-12,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00800,2024-10-11,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00801,2025-02-09,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST00802,2025-04-17,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00803,2024-10-19,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00804,2024-11-09,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00805,2024-12-28,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00806,2024-10-24,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00807,2025-04-15,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00808,2024-02-28,Indore,Central,Tier-2,18-24,Flagship Store
+CUST00809,2024-12-05,Lucknow,North,Tier-2,25-34,Web
+CUST00810,2024-12-26,Pune,West,Tier-1,25-34,Flagship Store
+CUST00811,2024-09-23,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00812,2024-03-31,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00813,2025-03-29,Hyderabad,South,Tier-1,18-24,Web
+CUST00814,2024-01-18,Kochi,South,Tier-2,35-44,Mobile App
+CUST00815,2024-02-05,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00816,2024-02-01,Delhi,North,Tier-1,35-44,Mobile App
+CUST00817,2025-01-10,Delhi,North,Tier-1,35-44,Mobile App
+CUST00818,2024-04-29,Ahmedabad,West,Tier-2,55+,Web
+CUST00819,2024-07-03,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00820,2024-12-25,Kochi,South,Tier-2,25-34,Web
+CUST00821,2024-04-24,Kochi,South,Tier-2,35-44,Web
+CUST00822,2025-01-01,Bengaluru,South,Tier-1,18-24,Web
+CUST00823,2024-04-09,Kochi,South,Tier-2,18-24,Web
+CUST00824,2024-12-24,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00825,2025-03-30,Pune,West,Tier-1,35-44,Web
+CUST00826,2024-02-27,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00827,2024-02-13,Mumbai,West,Tier-1,45-54,Mobile App
+CUST00828,2024-06-15,Pune,West,Tier-1,25-34,Web
+CUST00829,2024-06-28,Hyderabad,South,Tier-1,35-44,Web
+CUST00830,2024-07-18,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00831,2024-06-16,Lucknow,North,Tier-2,45-54,Web
+CUST00832,2024-02-16,Delhi,North,Tier-1,25-34,Web
+CUST00833,2024-12-12,Kochi,South,Tier-2,25-34,Mobile App
+CUST00834,2024-06-28,Delhi,North,Tier-1,25-34,Web
+CUST00835,2024-12-19,Kochi,South,Tier-2,25-34,Mobile App
+CUST00836,2024-03-04,Kochi,South,Tier-2,25-34,Mobile App
+CUST00837,2024-02-10,Mumbai,West,Tier-1,25-34,Web
+CUST00838,2024-07-02,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00839,2025-04-09,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST00840,2024-10-01,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00841,2024-01-04,Delhi,North,Tier-1,25-34,Mobile App
+CUST00842,2025-01-10,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00843,2024-02-17,Indore,Central,Tier-2,45-54,Mobile App
+CUST00844,2024-06-27,Ahmedabad,West,Tier-2,35-44,Web
+CUST00845,2024-10-11,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00846,2025-03-23,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00847,2025-04-27,Jaipur,North,Tier-2,25-34,Web
+CUST00848,2024-11-03,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00849,2024-10-27,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00850,2024-10-02,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00851,2025-02-09,Kochi,South,Tier-2,25-34,Web
+CUST00852,2024-02-20,Mumbai,West,Tier-1,35-44,Web
+CUST00853,2024-09-24,Hyderabad,South,Tier-1,55+,Mobile App
+CUST00854,2025-03-03,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00855,2024-08-01,Indore,Central,Tier-2,25-34,Web
+CUST00856,2024-12-10,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00857,2024-03-18,Pune,West,Tier-1,55+,Web
+CUST00858,2025-05-15,Delhi,North,Tier-1,18-24,Web
+CUST00859,2024-01-28,Jaipur,North,Tier-2,18-24,Web
+CUST00860,2025-01-12,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00861,2025-04-29,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00862,2025-04-16,Lucknow,North,Tier-2,25-34,Web
+CUST00863,2024-10-23,Ahmedabad,West,Tier-2,55+,Web
+CUST00864,2024-06-03,Ahmedabad,West,Tier-2,55+,Web
+CUST00865,2024-02-26,Pune,West,Tier-1,45-54,Mobile App
+CUST00866,2024-11-18,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00867,2025-01-31,Lucknow,North,Tier-2,45-54,Mobile App
+CUST00868,2025-05-14,Ahmedabad,West,Tier-2,25-34,Web
+CUST00869,2024-02-13,Pune,West,Tier-1,35-44,Mobile App
+CUST00870,2024-05-10,Bengaluru,South,Tier-1,45-54,Web
+CUST00871,2024-11-10,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00872,2024-07-13,Lucknow,North,Tier-2,45-54,Mobile App
+CUST00873,2024-02-29,Kochi,South,Tier-2,25-34,Mobile App
+CUST00874,2024-03-09,Indore,Central,Tier-2,35-44,Mobile App
+CUST00875,2024-10-23,Kochi,South,Tier-2,25-34,Mobile App
+CUST00876,2025-03-03,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST00877,2024-02-04,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST00878,2024-04-05,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00879,2024-08-30,Jaipur,North,Tier-2,18-24,Web
+CUST00880,2024-12-08,Pune,West,Tier-1,25-34,Mobile App
+CUST00881,2024-06-21,Ahmedabad,West,Tier-2,35-44,Web
+CUST00882,2024-01-23,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00883,2024-07-29,Ahmedabad,West,Tier-2,18-24,Web
+CUST00884,2024-10-23,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00885,2024-06-07,Kochi,South,Tier-2,18-24,Mobile App
+CUST00886,2025-04-04,Jaipur,North,Tier-2,45-54,Mobile App
+CUST00887,2024-08-23,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00888,2024-07-29,Lucknow,North,Tier-2,25-34,Mobile App
+CUST00889,2024-05-16,Mumbai,West,Tier-1,25-34,Web
+CUST00890,2024-04-29,Kochi,South,Tier-2,25-34,Mobile App
+CUST00891,2024-06-16,Delhi,North,Tier-1,45-54,Web
+CUST00892,2024-05-16,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00893,2024-01-24,Delhi,North,Tier-1,25-34,Mobile App
+CUST00894,2025-03-05,Hyderabad,South,Tier-1,35-44,Web
+CUST00895,2024-03-23,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST00896,2025-04-07,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST00897,2024-03-11,Delhi,North,Tier-1,55+,Flagship Store
+CUST00898,2024-07-03,Kochi,South,Tier-2,45-54,Web
+CUST00899,2025-04-28,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00900,2024-07-15,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST00901,2024-10-08,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST00902,2024-04-03,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST00903,2025-01-01,Pune,West,Tier-1,35-44,Mobile App
+CUST00904,2024-06-10,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST00905,2025-04-08,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00906,2024-09-08,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST00907,2024-07-22,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST00908,2025-04-14,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00909,2025-05-06,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00910,2025-01-03,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00911,2025-04-04,Pune,West,Tier-1,25-34,Web
+CUST00912,2025-02-21,Jaipur,North,Tier-2,45-54,Mobile App
+CUST00913,2024-08-24,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00914,2024-02-11,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST00915,2024-09-27,Jaipur,North,Tier-2,25-34,Mobile App
+CUST00916,2024-08-08,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST00917,2024-01-07,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00918,2024-09-24,Bengaluru,South,Tier-1,25-34,Web
+CUST00919,2025-04-08,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST00920,2024-02-28,Pune,West,Tier-1,25-34,Mobile App
+CUST00921,2024-04-23,Hyderabad,South,Tier-1,35-44,Web
+CUST00922,2024-07-06,Bengaluru,South,Tier-1,25-34,Web
+CUST00923,2025-05-09,Kochi,South,Tier-2,18-24,Flagship Store
+CUST00924,2024-04-10,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00925,2024-08-02,Hyderabad,South,Tier-1,18-24,Web
+CUST00926,2024-02-21,Pune,West,Tier-1,45-54,Web
+CUST00927,2025-03-04,Jaipur,North,Tier-2,35-44,Mobile App
+CUST00928,2024-05-20,Delhi,North,Tier-1,25-34,Flagship Store
+CUST00929,2024-10-11,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00930,2025-03-21,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST00931,2024-06-02,Kochi,South,Tier-2,25-34,Mobile App
+CUST00932,2024-02-19,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00933,2024-12-03,Ahmedabad,West,Tier-2,35-44,Web
+CUST00934,2024-08-27,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00935,2024-09-05,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST00936,2024-05-02,Mumbai,West,Tier-1,35-44,Mobile App
+CUST00937,2024-05-02,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00938,2024-02-01,Pune,West,Tier-1,25-34,Flagship Store
+CUST00939,2025-03-14,Kochi,South,Tier-2,35-44,Web
+CUST00940,2024-11-14,Indore,Central,Tier-2,25-34,Mobile App
+CUST00941,2024-06-20,Bengaluru,South,Tier-1,35-44,Web
+CUST00942,2024-02-07,Pune,West,Tier-1,18-24,Flagship Store
+CUST00943,2025-01-08,Delhi,North,Tier-1,25-34,Web
+CUST00944,2024-05-14,Kochi,South,Tier-2,18-24,Mobile App
+CUST00945,2025-01-17,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST00946,2025-03-11,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST00947,2025-04-12,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00948,2024-10-27,Kochi,South,Tier-2,45-54,Web
+CUST00949,2025-05-08,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST00950,2025-02-18,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST00951,2025-04-29,Ahmedabad,West,Tier-2,25-34,Web
+CUST00952,2024-03-30,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00953,2025-04-04,Kochi,South,Tier-2,25-34,Mobile App
+CUST00954,2024-08-02,Delhi,North,Tier-1,25-34,Mobile App
+CUST00955,2024-01-21,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST00956,2024-01-11,Indore,Central,Tier-2,25-34,Web
+CUST00957,2025-03-07,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST00958,2024-04-20,Bengaluru,South,Tier-1,25-34,Web
+CUST00959,2024-04-28,Delhi,North,Tier-1,35-44,Flagship Store
+CUST00960,2024-06-06,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST00961,2025-03-05,Pune,West,Tier-1,18-24,Web
+CUST00962,2024-07-11,Pune,West,Tier-1,25-34,Web
+CUST00963,2024-05-20,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST00964,2024-04-05,Ahmedabad,West,Tier-2,18-24,Web
+CUST00965,2025-05-13,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST00966,2024-03-18,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST00967,2024-12-02,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST00968,2024-08-12,Jaipur,North,Tier-2,18-24,Mobile App
+CUST00969,2025-03-19,Pune,West,Tier-1,25-34,Mobile App
+CUST00970,2024-07-29,Mumbai,West,Tier-1,25-34,Mobile App
+CUST00971,2024-10-02,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST00972,2024-03-07,Kochi,South,Tier-2,35-44,Mobile App
+CUST00973,2024-11-15,Jaipur,North,Tier-2,18-24,Web
+CUST00974,2024-06-04,Kochi,South,Tier-2,25-34,Mobile App
+CUST00975,2025-05-06,Kochi,South,Tier-2,35-44,Web
+CUST00976,2024-10-14,Lucknow,North,Tier-2,35-44,Mobile App
+CUST00977,2024-03-24,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00978,2024-04-17,Kochi,South,Tier-2,25-34,Mobile App
+CUST00979,2024-03-07,Kochi,South,Tier-2,25-34,Flagship Store
+CUST00980,2025-01-01,Indore,Central,Tier-2,25-34,Flagship Store
+CUST00981,2024-12-14,Lucknow,North,Tier-2,18-24,Mobile App
+CUST00982,2024-07-07,Hyderabad,South,Tier-1,25-34,Web
+CUST00983,2024-09-30,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST00984,2024-12-11,Pune,West,Tier-1,25-34,Flagship Store
+CUST00985,2024-01-23,Indore,Central,Tier-2,45-54,Flagship Store
+CUST00986,2025-04-16,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST00987,2025-02-05,Delhi,North,Tier-1,45-54,Mobile App
+CUST00988,2024-09-21,Indore,Central,Tier-2,45-54,Flagship Store
+CUST00989,2024-08-23,Bengaluru,South,Tier-1,18-24,Web
+CUST00990,2024-11-24,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00991,2024-06-12,Mumbai,West,Tier-1,18-24,Web
+CUST00992,2024-05-21,Pune,West,Tier-1,35-44,Flagship Store
+CUST00993,2024-08-28,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST00994,2024-01-29,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST00995,2025-03-07,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST00996,2024-03-28,Lucknow,North,Tier-2,18-24,Web
+CUST00997,2024-10-16,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST00998,2025-02-22,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST00999,2024-02-13,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01000,2024-02-20,Indore,Central,Tier-2,35-44,Web
+CUST01001,2024-04-03,Bengaluru,South,Tier-1,45-54,Web
+CUST01002,2024-03-13,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01003,2024-08-26,Lucknow,North,Tier-2,25-34,Web
+CUST01004,2024-11-07,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01005,2024-02-02,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01006,2024-03-05,Pune,West,Tier-1,25-34,Flagship Store
+CUST01007,2024-12-15,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01008,2025-05-01,Jaipur,North,Tier-2,55+,Flagship Store
+CUST01009,2024-06-05,Kochi,South,Tier-2,18-24,Web
+CUST01010,2024-03-17,Kochi,South,Tier-2,25-34,Web
+CUST01011,2025-05-14,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01012,2024-06-06,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01013,2024-07-01,Ahmedabad,West,Tier-2,45-54,Web
+CUST01014,2024-09-12,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01015,2025-04-29,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01016,2024-04-16,Indore,Central,Tier-2,45-54,Web
+CUST01017,2024-10-29,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01018,2024-09-18,Lucknow,North,Tier-2,45-54,Web
+CUST01019,2024-12-23,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01020,2024-10-29,Pune,West,Tier-1,25-34,Mobile App
+CUST01021,2024-09-08,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01022,2024-01-14,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01023,2025-03-21,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01024,2024-09-09,Hyderabad,South,Tier-1,45-54,Web
+CUST01025,2024-09-10,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01026,2024-07-30,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01027,2025-03-31,Kochi,South,Tier-2,18-24,Web
+CUST01028,2024-02-07,Hyderabad,South,Tier-1,25-34,Web
+CUST01029,2024-07-20,Jaipur,North,Tier-2,55+,Flagship Store
+CUST01030,2025-03-02,Hyderabad,South,Tier-1,18-24,Web
+CUST01031,2024-02-04,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01032,2024-09-04,Delhi,North,Tier-1,25-34,Mobile App
+CUST01033,2025-01-13,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01034,2024-03-28,Mumbai,West,Tier-1,55+,Web
+CUST01035,2025-05-10,Pune,West,Tier-1,45-54,Web
+CUST01036,2024-11-11,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST01037,2024-02-27,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01038,2024-01-09,Indore,Central,Tier-2,35-44,Web
+CUST01039,2024-10-28,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01040,2024-10-02,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST01041,2024-06-09,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01042,2024-03-15,Lucknow,North,Tier-2,55+,Web
+CUST01043,2025-02-26,Lucknow,North,Tier-2,18-24,Web
+CUST01044,2024-12-08,Delhi,North,Tier-1,18-24,Web
+CUST01045,2024-08-26,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01046,2025-03-12,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01047,2024-12-27,Jaipur,North,Tier-2,18-24,Mobile App
+CUST01048,2025-04-12,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01049,2024-04-13,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01050,2025-03-08,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01051,2025-01-24,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01052,2024-10-19,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01053,2025-04-04,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01054,2024-11-25,Pune,West,Tier-1,25-34,Flagship Store
+CUST01055,2024-08-09,Mumbai,West,Tier-1,18-24,Web
+CUST01056,2024-05-23,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01057,2024-11-23,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01058,2025-01-16,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01059,2025-03-06,Hyderabad,South,Tier-1,45-54,Web
+CUST01060,2025-01-11,Pune,West,Tier-1,35-44,Web
+CUST01061,2025-04-18,Pune,West,Tier-1,55+,Mobile App
+CUST01062,2025-02-10,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01063,2024-08-03,Indore,Central,Tier-2,25-34,Web
+CUST01064,2024-12-19,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01065,2024-12-07,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST01066,2024-12-22,Pune,West,Tier-1,18-24,Web
+CUST01067,2025-02-16,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01068,2024-10-19,Pune,West,Tier-1,45-54,Web
+CUST01069,2025-04-23,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01070,2024-04-14,Ahmedabad,West,Tier-2,55+,Mobile App
+CUST01071,2024-11-17,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01072,2024-10-19,Bengaluru,South,Tier-1,18-24,Web
+CUST01073,2025-01-06,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01074,2025-01-09,Lucknow,North,Tier-2,18-24,Web
+CUST01075,2024-07-28,Hyderabad,South,Tier-1,18-24,Web
+CUST01076,2024-11-18,Pune,West,Tier-1,18-24,Flagship Store
+CUST01077,2024-03-14,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01078,2025-03-27,Jaipur,North,Tier-2,35-44,Web
+CUST01079,2025-03-13,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01080,2024-12-16,Indore,Central,Tier-2,25-34,Web
+CUST01081,2024-12-24,Delhi,North,Tier-1,25-34,Mobile App
+CUST01082,2025-03-22,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01083,2024-04-14,Hyderabad,South,Tier-1,45-54,Web
+CUST01084,2025-02-11,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01085,2025-03-25,Pune,West,Tier-1,35-44,Flagship Store
+CUST01086,2025-01-26,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST01087,2024-03-22,Pune,West,Tier-1,25-34,Web
+CUST01088,2024-12-15,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST01089,2024-11-03,Kochi,South,Tier-2,35-44,Mobile App
+CUST01090,2024-12-28,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01091,2024-02-06,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01092,2025-05-06,Kochi,South,Tier-2,25-34,Web
+CUST01093,2025-02-02,Pune,West,Tier-1,45-54,Mobile App
+CUST01094,2025-02-15,Pune,West,Tier-1,45-54,Flagship Store
+CUST01095,2025-01-28,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01096,2024-06-14,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01097,2024-05-21,Lucknow,North,Tier-2,25-34,Web
+CUST01098,2024-06-03,Hyderabad,South,Tier-1,25-34,Web
+CUST01099,2024-09-11,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01100,2025-01-09,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01101,2024-10-22,Kochi,South,Tier-2,25-34,Mobile App
+CUST01102,2025-04-14,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01103,2024-12-05,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01104,2024-05-06,Pune,West,Tier-1,35-44,Flagship Store
+CUST01105,2025-02-19,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01106,2025-03-21,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01107,2024-08-07,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01108,2024-06-10,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST01109,2024-02-22,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01110,2025-04-22,Bengaluru,South,Tier-1,25-34,Web
+CUST01111,2024-02-07,Ahmedabad,West,Tier-2,35-44,Web
+CUST01112,2025-03-11,Lucknow,North,Tier-2,35-44,Web
+CUST01113,2024-05-18,Ahmedabad,West,Tier-2,45-54,Web
+CUST01114,2024-01-23,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01115,2024-11-19,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01116,2025-05-08,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01117,2025-02-12,Mumbai,West,Tier-1,25-34,Web
+CUST01118,2024-07-02,Hyderabad,South,Tier-1,25-34,Web
+CUST01119,2024-03-30,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST01120,2025-03-10,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01121,2024-04-13,Indore,Central,Tier-2,35-44,Web
+CUST01122,2024-11-08,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01123,2024-12-11,Pune,West,Tier-1,25-34,Web
+CUST01124,2024-05-26,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01125,2024-07-03,Pune,West,Tier-1,18-24,Flagship Store
+CUST01126,2025-04-12,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01127,2024-03-15,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01128,2025-03-26,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01129,2024-05-16,Pune,West,Tier-1,18-24,Mobile App
+CUST01130,2024-09-16,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST01131,2025-02-09,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01132,2024-06-06,Kochi,South,Tier-2,25-34,Mobile App
+CUST01133,2024-03-26,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01134,2025-04-06,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01135,2024-08-30,Pune,West,Tier-1,18-24,Flagship Store
+CUST01136,2025-01-26,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01137,2024-09-28,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01138,2024-11-05,Indore,Central,Tier-2,35-44,Web
+CUST01139,2024-02-09,Delhi,North,Tier-1,18-24,Web
+CUST01140,2025-01-08,Hyderabad,South,Tier-1,18-24,Web
+CUST01141,2024-09-26,Pune,West,Tier-1,25-34,Web
+CUST01142,2025-01-05,Jaipur,North,Tier-2,18-24,Mobile App
+CUST01143,2024-01-09,Pune,West,Tier-1,35-44,Flagship Store
+CUST01144,2024-03-01,Hyderabad,South,Tier-1,45-54,Web
+CUST01145,2024-03-31,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01146,2025-05-03,Delhi,North,Tier-1,18-24,Web
+CUST01147,2024-01-27,Delhi,North,Tier-1,18-24,Web
+CUST01148,2024-02-23,Indore,Central,Tier-2,35-44,Mobile App
+CUST01149,2024-08-14,Pune,West,Tier-1,25-34,Flagship Store
+CUST01150,2024-09-15,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01151,2024-10-30,Pune,West,Tier-1,55+,Mobile App
+CUST01152,2025-02-08,Hyderabad,South,Tier-1,18-24,Web
+CUST01153,2024-05-27,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01154,2024-11-29,Kochi,South,Tier-2,25-34,Mobile App
+CUST01155,2025-02-13,Pune,West,Tier-1,25-34,Web
+CUST01156,2024-11-08,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01157,2024-07-13,Jaipur,North,Tier-2,45-54,Web
+CUST01158,2024-08-20,Hyderabad,South,Tier-1,25-34,Web
+CUST01159,2024-05-18,Delhi,North,Tier-1,45-54,Web
+CUST01160,2025-04-29,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01161,2024-10-15,Jaipur,North,Tier-2,25-34,Web
+CUST01162,2025-04-01,Pune,West,Tier-1,18-24,Web
+CUST01163,2025-01-04,Ahmedabad,West,Tier-2,18-24,Web
+CUST01164,2024-04-29,Hyderabad,South,Tier-1,35-44,Web
+CUST01165,2024-03-05,Jaipur,North,Tier-2,18-24,Mobile App
+CUST01166,2024-03-15,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01167,2024-12-27,Bengaluru,South,Tier-1,25-34,Web
+CUST01168,2024-03-04,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01169,2024-04-14,Pune,West,Tier-1,35-44,Web
+CUST01170,2024-03-10,Pune,West,Tier-1,25-34,Web
+CUST01171,2025-02-22,Jaipur,North,Tier-2,55+,Web
+CUST01172,2024-08-10,Ahmedabad,West,Tier-2,18-24,Web
+CUST01173,2024-11-02,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01174,2024-12-09,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01175,2024-05-21,Indore,Central,Tier-2,25-34,Mobile App
+CUST01176,2024-07-19,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST01177,2024-05-24,Bengaluru,South,Tier-1,18-24,Web
+CUST01178,2024-05-30,Indore,Central,Tier-2,18-24,Mobile App
+CUST01179,2024-10-12,Indore,Central,Tier-2,35-44,Web
+CUST01180,2024-05-05,Hyderabad,South,Tier-1,25-34,Web
+CUST01181,2024-06-05,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01182,2024-10-11,Pune,West,Tier-1,25-34,Web
+CUST01183,2024-12-30,Kochi,South,Tier-2,35-44,Web
+CUST01184,2025-02-11,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01185,2024-10-10,Kochi,South,Tier-2,25-34,Web
+CUST01186,2024-02-26,Jaipur,North,Tier-2,35-44,Web
+CUST01187,2024-07-07,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01188,2025-01-26,Pune,West,Tier-1,25-34,Mobile App
+CUST01189,2024-08-27,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01190,2025-01-21,Indore,Central,Tier-2,25-34,Mobile App
+CUST01191,2024-04-17,Ahmedabad,West,Tier-2,25-34,Web
+CUST01192,2024-01-23,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01193,2024-09-22,Jaipur,North,Tier-2,35-44,Web
+CUST01194,2025-05-06,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01195,2024-11-16,Hyderabad,South,Tier-1,35-44,Web
+CUST01196,2025-04-07,Ahmedabad,West,Tier-2,25-34,Web
+CUST01197,2024-10-18,Hyderabad,South,Tier-1,25-34,Web
+CUST01198,2025-01-10,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01199,2024-03-27,Mumbai,West,Tier-1,25-34,Web
+CUST01200,2024-02-06,Hyderabad,South,Tier-1,45-54,Web
+CUST01201,2025-03-03,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01202,2024-12-25,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01203,2024-05-07,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01204,2024-01-08,Mumbai,West,Tier-1,25-34,Web
+CUST01205,2024-10-18,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01206,2024-05-28,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01207,2024-04-16,Pune,West,Tier-1,35-44,Flagship Store
+CUST01208,2025-02-26,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01209,2024-05-11,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01210,2024-03-28,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01211,2024-05-14,Delhi,North,Tier-1,25-34,Web
+CUST01212,2024-06-29,Indore,Central,Tier-2,35-44,Mobile App
+CUST01213,2024-04-06,Lucknow,North,Tier-2,25-34,Web
+CUST01214,2024-09-29,Ahmedabad,West,Tier-2,25-34,Web
+CUST01215,2024-10-14,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST01216,2024-06-13,Indore,Central,Tier-2,35-44,Web
+CUST01217,2024-11-07,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST01218,2024-08-22,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01219,2025-01-14,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST01220,2024-04-25,Pune,West,Tier-1,18-24,Mobile App
+CUST01221,2024-10-17,Lucknow,North,Tier-2,35-44,Web
+CUST01222,2024-10-14,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01223,2025-04-23,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01224,2025-03-16,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01225,2025-03-05,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01226,2024-03-19,Pune,West,Tier-1,35-44,Web
+CUST01227,2025-04-25,Hyderabad,South,Tier-1,35-44,Web
+CUST01228,2025-04-08,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01229,2024-12-12,Delhi,North,Tier-1,25-34,Mobile App
+CUST01230,2024-10-23,Bengaluru,South,Tier-1,45-54,Web
+CUST01231,2025-02-14,Pune,West,Tier-1,25-34,Flagship Store
+CUST01232,2024-03-07,Pune,West,Tier-1,35-44,Mobile App
+CUST01233,2024-05-26,Hyderabad,South,Tier-1,45-54,Web
+CUST01234,2025-03-05,Pune,West,Tier-1,18-24,Mobile App
+CUST01235,2025-03-17,Indore,Central,Tier-2,25-34,Mobile App
+CUST01236,2024-03-05,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01237,2025-03-19,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01238,2024-03-05,Hyderabad,South,Tier-1,18-24,Web
+CUST01239,2024-12-31,Pune,West,Tier-1,35-44,Web
+CUST01240,2025-04-10,Lucknow,North,Tier-2,55+,Flagship Store
+CUST01241,2024-10-23,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST01242,2024-03-07,Delhi,North,Tier-1,35-44,Web
+CUST01243,2025-04-07,Pune,West,Tier-1,25-34,Mobile App
+CUST01244,2025-01-14,Pune,West,Tier-1,25-34,Flagship Store
+CUST01245,2025-05-14,Mumbai,West,Tier-1,25-34,Web
+CUST01246,2025-03-24,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01247,2025-03-10,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01248,2024-05-26,Kochi,South,Tier-2,35-44,Mobile App
+CUST01249,2024-07-29,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01250,2025-04-28,Pune,West,Tier-1,25-34,Web
+CUST01251,2025-04-11,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01252,2024-06-23,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01253,2024-03-01,Jaipur,North,Tier-2,18-24,Web
+CUST01254,2025-02-16,Indore,Central,Tier-2,25-34,Mobile App
+CUST01255,2025-04-18,Indore,Central,Tier-2,35-44,Mobile App
+CUST01256,2025-04-13,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01257,2024-05-27,Jaipur,North,Tier-2,25-34,Web
+CUST01258,2024-08-13,Ahmedabad,West,Tier-2,35-44,Web
+CUST01259,2024-06-07,Ahmedabad,West,Tier-2,25-34,Web
+CUST01260,2024-09-06,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01261,2024-08-24,Delhi,North,Tier-1,18-24,Mobile App
+CUST01262,2024-02-09,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST01263,2025-02-01,Delhi,North,Tier-1,18-24,Web
+CUST01264,2025-03-04,Lucknow,North,Tier-2,55+,Web
+CUST01265,2024-04-10,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01266,2025-04-04,Pune,West,Tier-1,25-34,Flagship Store
+CUST01267,2025-04-06,Delhi,North,Tier-1,18-24,Flagship Store
+CUST01268,2025-02-21,Jaipur,North,Tier-2,55+,Mobile App
+CUST01269,2025-03-29,Ahmedabad,West,Tier-2,45-54,Web
+CUST01270,2024-06-08,Jaipur,North,Tier-2,45-54,Web
+CUST01271,2024-06-05,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01272,2024-07-15,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01273,2024-08-03,Delhi,North,Tier-1,25-34,Mobile App
+CUST01274,2025-01-14,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01275,2024-03-04,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01276,2024-06-26,Mumbai,West,Tier-1,45-54,Web
+CUST01277,2024-12-07,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01278,2025-03-05,Bengaluru,South,Tier-1,35-44,Web
+CUST01279,2024-11-02,Pune,West,Tier-1,25-34,Web
+CUST01280,2024-03-17,Mumbai,West,Tier-1,45-54,Web
+CUST01281,2024-03-23,Ahmedabad,West,Tier-2,25-34,Web
+CUST01282,2024-08-27,Mumbai,West,Tier-1,18-24,Web
+CUST01283,2024-11-01,Mumbai,West,Tier-1,25-34,Web
+CUST01284,2024-09-25,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01285,2024-01-21,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01286,2024-03-31,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01287,2024-12-25,Pune,West,Tier-1,35-44,Mobile App
+CUST01288,2024-04-23,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01289,2025-05-07,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01290,2025-04-16,Indore,Central,Tier-2,25-34,Web
+CUST01291,2024-10-18,Kochi,South,Tier-2,25-34,Web
+CUST01292,2024-10-12,Ahmedabad,West,Tier-2,45-54,Web
+CUST01293,2025-05-05,Pune,West,Tier-1,55+,Mobile App
+CUST01294,2025-02-06,Delhi,North,Tier-1,18-24,Web
+CUST01295,2025-05-12,Ahmedabad,West,Tier-2,45-54,Web
+CUST01296,2024-07-10,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01297,2024-07-02,Pune,West,Tier-1,45-54,Mobile App
+CUST01298,2024-08-03,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01299,2024-05-24,Jaipur,North,Tier-2,35-44,Web
+CUST01300,2024-10-30,Pune,West,Tier-1,35-44,Flagship Store
+CUST01301,2025-02-20,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01302,2024-06-06,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01303,2024-01-09,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01304,2024-10-26,Pune,West,Tier-1,25-34,Flagship Store
+CUST01305,2024-03-10,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST01306,2024-03-14,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01307,2024-08-02,Ahmedabad,West,Tier-2,35-44,Web
+CUST01308,2024-09-30,Kochi,South,Tier-2,18-24,Web
+CUST01309,2024-04-27,Hyderabad,South,Tier-1,25-34,Web
+CUST01310,2025-04-15,Mumbai,West,Tier-1,25-34,Web
+CUST01311,2024-06-25,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01312,2024-07-31,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01313,2024-07-14,Indore,Central,Tier-2,25-34,Mobile App
+CUST01314,2024-01-18,Lucknow,North,Tier-2,45-54,Mobile App
+CUST01315,2024-01-17,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST01316,2024-02-19,Bengaluru,South,Tier-1,18-24,Web
+CUST01317,2024-02-24,Kochi,South,Tier-2,18-24,Mobile App
+CUST01318,2024-06-24,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01319,2024-05-22,Kochi,South,Tier-2,18-24,Mobile App
+CUST01320,2024-08-12,Ahmedabad,West,Tier-2,25-34,Web
+CUST01321,2024-01-04,Pune,West,Tier-1,25-34,Mobile App
+CUST01322,2024-01-28,Lucknow,North,Tier-2,45-54,Web
+CUST01323,2025-04-12,Pune,West,Tier-1,35-44,Mobile App
+CUST01324,2025-03-07,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01325,2024-08-18,Delhi,North,Tier-1,35-44,Web
+CUST01326,2024-07-23,Hyderabad,South,Tier-1,35-44,Web
+CUST01327,2024-08-04,Indore,Central,Tier-2,45-54,Mobile App
+CUST01328,2025-01-24,Pune,West,Tier-1,25-34,Mobile App
+CUST01329,2024-07-27,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01330,2024-10-16,Indore,Central,Tier-2,25-34,Mobile App
+CUST01331,2024-03-20,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01332,2024-06-22,Hyderabad,South,Tier-1,25-34,Web
+CUST01333,2024-10-02,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01334,2025-03-16,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01335,2024-02-04,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01336,2024-06-06,Hyderabad,South,Tier-1,35-44,Web
+CUST01337,2025-04-06,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01338,2024-06-16,Delhi,North,Tier-1,18-24,Flagship Store
+CUST01339,2024-07-01,Kochi,South,Tier-2,35-44,Web
+CUST01340,2024-08-15,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01341,2024-10-31,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01342,2024-08-16,Indore,Central,Tier-2,35-44,Mobile App
+CUST01343,2024-01-14,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01344,2024-07-31,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01345,2025-01-20,Delhi,North,Tier-1,25-34,Web
+CUST01346,2024-04-29,Indore,Central,Tier-2,35-44,Flagship Store
+CUST01347,2024-03-21,Jaipur,North,Tier-2,55+,Web
+CUST01348,2024-06-14,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01349,2024-10-30,Lucknow,North,Tier-2,25-34,Web
+CUST01350,2025-05-01,Delhi,North,Tier-1,35-44,Web
+CUST01351,2024-09-25,Delhi,North,Tier-1,25-34,Web
+CUST01352,2024-09-21,Delhi,North,Tier-1,55+,Flagship Store
+CUST01353,2024-01-01,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01354,2024-05-28,Pune,West,Tier-1,18-24,Flagship Store
+CUST01355,2024-06-16,Pune,West,Tier-1,25-34,Web
+CUST01356,2024-02-02,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST01357,2024-12-26,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01358,2025-01-19,Bengaluru,South,Tier-1,25-34,Web
+CUST01359,2025-03-17,Jaipur,North,Tier-2,25-34,Web
+CUST01360,2025-02-11,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01361,2024-10-01,Bengaluru,South,Tier-1,25-34,Web
+CUST01362,2025-05-15,Pune,West,Tier-1,55+,Web
+CUST01363,2025-04-16,Ahmedabad,West,Tier-2,35-44,Web
+CUST01364,2024-10-26,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST01365,2025-04-05,Pune,West,Tier-1,35-44,Web
+CUST01366,2024-02-25,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01367,2025-02-21,Pune,West,Tier-1,35-44,Flagship Store
+CUST01368,2025-01-14,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01369,2025-03-07,Delhi,North,Tier-1,25-34,Web
+CUST01370,2024-11-13,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01371,2024-10-25,Indore,Central,Tier-2,35-44,Mobile App
+CUST01372,2024-01-09,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01373,2024-04-06,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01374,2025-02-28,Kochi,South,Tier-2,25-34,Web
+CUST01375,2025-03-03,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01376,2024-12-08,Kochi,South,Tier-2,35-44,Mobile App
+CUST01377,2024-07-13,Ahmedabad,West,Tier-2,25-34,Web
+CUST01378,2024-04-26,Kochi,South,Tier-2,45-54,Mobile App
+CUST01379,2024-09-01,Ahmedabad,West,Tier-2,18-24,Web
+CUST01380,2025-02-19,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01381,2024-03-31,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01382,2024-12-03,Lucknow,North,Tier-2,45-54,Mobile App
+CUST01383,2025-01-01,Kochi,South,Tier-2,35-44,Mobile App
+CUST01384,2024-10-18,Kochi,South,Tier-2,25-34,Mobile App
+CUST01385,2024-04-05,Pune,West,Tier-1,18-24,Web
+CUST01386,2025-04-14,Hyderabad,South,Tier-1,55+,Flagship Store
+CUST01387,2024-04-06,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01388,2024-11-05,Kochi,South,Tier-2,25-34,Web
+CUST01389,2025-02-20,Ahmedabad,West,Tier-2,35-44,Web
+CUST01390,2024-07-14,Kochi,South,Tier-2,35-44,Web
+CUST01391,2025-03-02,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01392,2024-08-27,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01393,2025-03-22,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01394,2024-02-16,Ahmedabad,West,Tier-2,25-34,Web
+CUST01395,2024-12-04,Indore,Central,Tier-2,18-24,Mobile App
+CUST01396,2025-01-21,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01397,2024-05-30,Delhi,North,Tier-1,35-44,Web
+CUST01398,2024-03-10,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01399,2024-08-06,Lucknow,North,Tier-2,25-34,Web
+CUST01400,2024-01-19,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01401,2024-03-29,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01402,2025-05-11,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01403,2024-05-21,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST01404,2024-08-13,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01405,2024-03-15,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST01406,2024-02-09,Ahmedabad,West,Tier-2,25-34,Web
+CUST01407,2024-09-01,Delhi,North,Tier-1,35-44,Web
+CUST01408,2024-06-17,Pune,West,Tier-1,35-44,Mobile App
+CUST01409,2025-03-09,Pune,West,Tier-1,25-34,Web
+CUST01410,2024-12-15,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01411,2024-10-18,Delhi,North,Tier-1,45-54,Flagship Store
+CUST01412,2024-04-01,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01413,2024-12-12,Pune,West,Tier-1,25-34,Mobile App
+CUST01414,2024-07-04,Jaipur,North,Tier-2,25-34,Web
+CUST01415,2024-01-17,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01416,2024-12-22,Ahmedabad,West,Tier-2,18-24,Web
+CUST01417,2025-02-12,Hyderabad,South,Tier-1,55+,Mobile App
+CUST01418,2024-03-12,Hyderabad,South,Tier-1,25-34,Web
+CUST01419,2025-02-19,Pune,West,Tier-1,45-54,Flagship Store
+CUST01420,2024-04-13,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01421,2024-04-20,Pune,West,Tier-1,35-44,Flagship Store
+CUST01422,2024-08-15,Ahmedabad,West,Tier-2,18-24,Web
+CUST01423,2024-01-12,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01424,2024-08-06,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01425,2024-12-24,Delhi,North,Tier-1,35-44,Mobile App
+CUST01426,2025-04-01,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01427,2024-07-09,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST01428,2025-02-07,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01429,2024-12-21,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01430,2024-10-27,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01431,2024-05-31,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01432,2024-06-01,Lucknow,North,Tier-2,25-34,Web
+CUST01433,2025-01-09,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST01434,2024-06-27,Pune,West,Tier-1,25-34,Flagship Store
+CUST01435,2024-01-21,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01436,2025-03-30,Indore,Central,Tier-2,25-34,Mobile App
+CUST01437,2024-05-24,Pune,West,Tier-1,25-34,Flagship Store
+CUST01438,2024-11-12,Indore,Central,Tier-2,35-44,Mobile App
+CUST01439,2025-05-03,Pune,West,Tier-1,35-44,Mobile App
+CUST01440,2025-03-20,Kochi,South,Tier-2,35-44,Web
+CUST01441,2024-10-23,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01442,2024-07-23,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01443,2024-01-19,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01444,2024-05-10,Kochi,South,Tier-2,18-24,Flagship Store
+CUST01445,2024-09-22,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01446,2024-10-01,Pune,West,Tier-1,25-34,Flagship Store
+CUST01447,2024-03-05,Indore,Central,Tier-2,18-24,Web
+CUST01448,2024-05-15,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01449,2025-03-14,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01450,2025-02-16,Kochi,South,Tier-2,18-24,Web
+CUST01451,2024-07-30,Ahmedabad,West,Tier-2,55+,Web
+CUST01452,2025-01-19,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01453,2024-10-09,Bengaluru,South,Tier-1,35-44,Web
+CUST01454,2024-03-01,Delhi,North,Tier-1,45-54,Web
+CUST01455,2024-07-10,Indore,Central,Tier-2,25-34,Mobile App
+CUST01456,2024-03-01,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01457,2024-12-27,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01458,2024-04-12,Pune,West,Tier-1,35-44,Mobile App
+CUST01459,2025-03-14,Hyderabad,South,Tier-1,45-54,Web
+CUST01460,2025-01-10,Bengaluru,South,Tier-1,18-24,Web
+CUST01461,2024-11-07,Hyderabad,South,Tier-1,25-34,Web
+CUST01462,2024-10-21,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01463,2024-09-27,Delhi,North,Tier-1,18-24,Web
+CUST01464,2024-10-23,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01465,2024-10-09,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01466,2025-02-05,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01467,2024-11-18,Indore,Central,Tier-2,25-34,Web
+CUST01468,2025-03-24,Delhi,North,Tier-1,35-44,Web
+CUST01469,2025-05-03,Mumbai,West,Tier-1,55+,Flagship Store
+CUST01470,2025-01-03,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01471,2024-11-06,Kochi,South,Tier-2,25-34,Mobile App
+CUST01472,2024-12-19,Ahmedabad,West,Tier-2,55+,Web
+CUST01473,2025-04-15,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01474,2024-03-07,Bengaluru,South,Tier-1,55+,Web
+CUST01475,2024-06-13,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01476,2024-04-08,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01477,2025-02-27,Pune,West,Tier-1,25-34,Mobile App
+CUST01478,2025-04-02,Pune,West,Tier-1,25-34,Mobile App
+CUST01479,2024-06-01,Pune,West,Tier-1,25-34,Flagship Store
+CUST01480,2025-01-27,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01481,2024-08-09,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST01482,2025-03-28,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01483,2025-03-18,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01484,2024-06-07,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01485,2024-03-21,Jaipur,North,Tier-2,18-24,Web
+CUST01486,2025-02-13,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01487,2024-12-02,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01488,2024-10-27,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01489,2024-10-20,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01490,2024-07-04,Indore,Central,Tier-2,25-34,Web
+CUST01491,2024-03-04,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01492,2025-01-09,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01493,2024-06-04,Mumbai,West,Tier-1,18-24,Mobile App
+CUST01494,2024-07-13,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01495,2024-12-20,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01496,2025-05-15,Mumbai,West,Tier-1,25-34,Web
+CUST01497,2025-02-12,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01498,2025-04-22,Jaipur,North,Tier-2,45-54,Mobile App
+CUST01499,2024-09-04,Delhi,North,Tier-1,55+,Flagship Store
+CUST01500,2025-02-02,Delhi,North,Tier-1,35-44,Web
+CUST01501,2024-09-02,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01502,2025-01-23,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01503,2024-10-30,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST01504,2024-11-13,Jaipur,North,Tier-2,55+,Mobile App
+CUST01505,2024-09-06,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01506,2024-10-09,Jaipur,North,Tier-2,35-44,Web
+CUST01507,2024-10-02,Lucknow,North,Tier-2,25-34,Web
+CUST01508,2024-06-02,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01509,2024-11-01,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01510,2024-10-10,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST01511,2024-01-20,Jaipur,North,Tier-2,25-34,Web
+CUST01512,2024-02-25,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01513,2024-03-19,Bengaluru,South,Tier-1,25-34,Web
+CUST01514,2024-03-20,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01515,2024-08-25,Mumbai,West,Tier-1,25-34,Web
+CUST01516,2024-09-21,Mumbai,West,Tier-1,35-44,Web
+CUST01517,2024-08-07,Kochi,South,Tier-2,35-44,Web
+CUST01518,2025-03-17,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01519,2024-09-05,Indore,Central,Tier-2,35-44,Web
+CUST01520,2025-02-25,Ahmedabad,West,Tier-2,25-34,Web
+CUST01521,2024-05-17,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01522,2024-10-11,Indore,Central,Tier-2,45-54,Web
+CUST01523,2024-04-01,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST01524,2025-04-03,Lucknow,North,Tier-2,45-54,Mobile App
+CUST01525,2024-10-16,Jaipur,North,Tier-2,45-54,Mobile App
+CUST01526,2024-11-12,Ahmedabad,West,Tier-2,35-44,Web
+CUST01527,2025-05-07,Hyderabad,South,Tier-1,35-44,Web
+CUST01528,2024-01-25,Lucknow,North,Tier-2,18-24,Web
+CUST01529,2024-03-11,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01530,2025-03-06,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01531,2024-01-02,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01532,2025-03-28,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01533,2024-09-08,Kochi,South,Tier-2,25-34,Mobile App
+CUST01534,2024-11-17,Jaipur,North,Tier-2,25-34,Web
+CUST01535,2024-12-25,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01536,2024-01-02,Pune,West,Tier-1,25-34,Flagship Store
+CUST01537,2024-03-08,Pune,West,Tier-1,25-34,Mobile App
+CUST01538,2024-01-02,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01539,2024-04-30,Pune,West,Tier-1,25-34,Flagship Store
+CUST01540,2024-11-12,Delhi,North,Tier-1,25-34,Mobile App
+CUST01541,2024-08-03,Pune,West,Tier-1,18-24,Mobile App
+CUST01542,2025-01-12,Kochi,South,Tier-2,18-24,Web
+CUST01543,2024-07-07,Indore,Central,Tier-2,25-34,Web
+CUST01544,2024-12-16,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01545,2024-05-25,Hyderabad,South,Tier-1,25-34,Web
+CUST01546,2025-03-26,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01547,2024-10-26,Delhi,North,Tier-1,18-24,Mobile App
+CUST01548,2025-04-11,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01549,2024-07-02,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01550,2024-10-27,Pune,West,Tier-1,35-44,Web
+CUST01551,2024-11-12,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01552,2024-08-10,Pune,West,Tier-1,35-44,Web
+CUST01553,2025-03-10,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01554,2024-12-05,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01555,2024-09-29,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01556,2024-11-29,Lucknow,North,Tier-2,35-44,Web
+CUST01557,2024-07-04,Indore,Central,Tier-2,25-34,Web
+CUST01558,2024-01-17,Delhi,North,Tier-1,35-44,Mobile App
+CUST01559,2024-07-15,Bengaluru,South,Tier-1,45-54,Web
+CUST01560,2024-02-25,Hyderabad,South,Tier-1,25-34,Web
+CUST01561,2024-10-22,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST01562,2025-01-26,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01563,2024-09-11,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01564,2024-12-11,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01565,2025-05-04,Kochi,South,Tier-2,25-34,Mobile App
+CUST01566,2024-01-13,Mumbai,West,Tier-1,35-44,Web
+CUST01567,2024-03-12,Indore,Central,Tier-2,35-44,Mobile App
+CUST01568,2024-06-20,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01569,2024-03-31,Pune,West,Tier-1,18-24,Mobile App
+CUST01570,2024-10-29,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST01571,2024-03-16,Delhi,North,Tier-1,35-44,Web
+CUST01572,2025-05-08,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01573,2024-02-25,Jaipur,North,Tier-2,25-34,Web
+CUST01574,2024-09-29,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01575,2024-02-24,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01576,2024-04-28,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01577,2024-07-06,Lucknow,North,Tier-2,45-54,Web
+CUST01578,2025-03-07,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01579,2024-12-11,Kochi,South,Tier-2,35-44,Web
+CUST01580,2025-01-18,Hyderabad,South,Tier-1,25-34,Web
+CUST01581,2025-04-25,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01582,2024-06-02,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01583,2025-04-25,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01584,2024-03-26,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST01585,2024-07-18,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01586,2024-12-03,Pune,West,Tier-1,45-54,Web
+CUST01587,2024-01-12,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01588,2024-07-03,Hyderabad,South,Tier-1,18-24,Web
+CUST01589,2024-01-23,Lucknow,North,Tier-2,35-44,Web
+CUST01590,2024-02-27,Hyderabad,South,Tier-1,35-44,Web
+CUST01591,2025-05-02,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01592,2024-10-16,Mumbai,West,Tier-1,25-34,Web
+CUST01593,2024-07-11,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01594,2024-01-17,Mumbai,West,Tier-1,25-34,Web
+CUST01595,2025-04-12,Lucknow,North,Tier-2,25-34,Web
+CUST01596,2024-07-27,Bengaluru,South,Tier-1,25-34,Web
+CUST01597,2024-09-13,Pune,West,Tier-1,25-34,Web
+CUST01598,2024-10-06,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01599,2024-12-22,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01600,2024-07-23,Jaipur,North,Tier-2,45-54,Web
+CUST01601,2025-03-29,Indore,Central,Tier-2,35-44,Web
+CUST01602,2024-01-18,Indore,Central,Tier-2,45-54,Mobile App
+CUST01603,2024-05-13,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01604,2024-11-07,Pune,West,Tier-1,35-44,Flagship Store
+CUST01605,2024-12-13,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01606,2024-06-27,Ahmedabad,West,Tier-2,25-34,Web
+CUST01607,2025-04-17,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01608,2024-01-15,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01609,2024-08-17,Delhi,North,Tier-1,35-44,Web
+CUST01610,2025-02-14,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01611,2025-03-13,Pune,West,Tier-1,25-34,Mobile App
+CUST01612,2024-01-25,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01613,2024-12-31,Delhi,North,Tier-1,18-24,Mobile App
+CUST01614,2024-08-11,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01615,2024-05-09,Delhi,North,Tier-1,45-54,Flagship Store
+CUST01616,2025-02-07,Indore,Central,Tier-2,55+,Web
+CUST01617,2024-05-20,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01618,2024-10-28,Kochi,South,Tier-2,25-34,Mobile App
+CUST01619,2024-12-21,Hyderabad,South,Tier-1,25-34,Web
+CUST01620,2025-02-27,Kochi,South,Tier-2,45-54,Mobile App
+CUST01621,2024-04-02,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01622,2024-08-04,Ahmedabad,West,Tier-2,18-24,Web
+CUST01623,2024-08-08,Pune,West,Tier-1,25-34,Web
+CUST01624,2025-05-07,Kochi,South,Tier-2,25-34,Web
+CUST01625,2024-01-29,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01626,2024-11-06,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST01627,2024-07-27,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01628,2024-11-26,Pune,West,Tier-1,25-34,Web
+CUST01629,2025-02-25,Kochi,South,Tier-2,45-54,Web
+CUST01630,2025-01-22,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01631,2024-06-11,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01632,2024-03-11,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01633,2024-12-11,Mumbai,West,Tier-1,55+,Mobile App
+CUST01634,2024-10-16,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01635,2024-04-13,Jaipur,North,Tier-2,45-54,Web
+CUST01636,2024-02-04,Jaipur,North,Tier-2,35-44,Web
+CUST01637,2024-02-16,Delhi,North,Tier-1,25-34,Web
+CUST01638,2025-03-07,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01639,2025-03-02,Kochi,South,Tier-2,18-24,Web
+CUST01640,2024-01-31,Delhi,North,Tier-1,45-54,Flagship Store
+CUST01641,2024-03-12,Hyderabad,South,Tier-1,35-44,Web
+CUST01642,2024-01-10,Delhi,North,Tier-1,18-24,Web
+CUST01643,2024-08-30,Indore,Central,Tier-2,25-34,Mobile App
+CUST01644,2024-11-18,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01645,2024-11-30,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01646,2024-11-01,Pune,West,Tier-1,55+,Web
+CUST01647,2024-06-07,Jaipur,North,Tier-2,45-54,Web
+CUST01648,2024-08-23,Jaipur,North,Tier-2,25-34,Web
+CUST01649,2025-05-15,Kochi,South,Tier-2,25-34,Web
+CUST01650,2025-03-01,Jaipur,North,Tier-2,18-24,Mobile App
+CUST01651,2024-10-14,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01652,2024-02-26,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01653,2024-09-26,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01654,2025-03-18,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01655,2024-06-13,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01656,2024-04-03,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01657,2024-07-25,Kochi,South,Tier-2,18-24,Flagship Store
+CUST01658,2024-08-09,Indore,Central,Tier-2,25-34,Mobile App
+CUST01659,2025-02-04,Bengaluru,South,Tier-1,45-54,Web
+CUST01660,2025-04-09,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01661,2025-02-14,Mumbai,West,Tier-1,35-44,Web
+CUST01662,2024-04-26,Pune,West,Tier-1,25-34,Mobile App
+CUST01663,2024-08-03,Mumbai,West,Tier-1,18-24,Web
+CUST01664,2024-02-06,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01665,2024-06-29,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01666,2024-07-16,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01667,2025-05-08,Kochi,South,Tier-2,35-44,Web
+CUST01668,2024-07-27,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01669,2024-09-22,Pune,West,Tier-1,18-24,Mobile App
+CUST01670,2024-06-25,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01671,2025-03-08,Jaipur,North,Tier-2,25-34,Web
+CUST01672,2024-02-11,Pune,West,Tier-1,25-34,Flagship Store
+CUST01673,2024-07-31,Delhi,North,Tier-1,18-24,Web
+CUST01674,2024-08-23,Bengaluru,South,Tier-1,45-54,Web
+CUST01675,2024-08-16,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01676,2024-11-27,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01677,2024-10-09,Kochi,South,Tier-2,55+,Mobile App
+CUST01678,2025-04-10,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01679,2024-09-17,Delhi,North,Tier-1,18-24,Flagship Store
+CUST01680,2024-10-01,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01681,2024-01-03,Pune,West,Tier-1,18-24,Web
+CUST01682,2025-01-05,Pune,West,Tier-1,25-34,Web
+CUST01683,2024-12-22,Delhi,North,Tier-1,25-34,Mobile App
+CUST01684,2024-07-22,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01685,2024-05-17,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01686,2024-05-06,Lucknow,North,Tier-2,45-54,Mobile App
+CUST01687,2025-03-16,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01688,2024-03-27,Hyderabad,South,Tier-1,45-54,Web
+CUST01689,2024-11-05,Pune,West,Tier-1,18-24,Flagship Store
+CUST01690,2024-02-25,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01691,2025-05-15,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01692,2025-03-08,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01693,2024-10-20,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01694,2024-04-15,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01695,2024-10-10,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01696,2025-02-18,Pune,West,Tier-1,25-34,Web
+CUST01697,2024-03-02,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST01698,2024-02-17,Indore,Central,Tier-2,35-44,Web
+CUST01699,2024-12-20,Delhi,North,Tier-1,18-24,Web
+CUST01700,2024-04-07,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01701,2024-10-07,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01702,2025-01-30,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01703,2025-04-16,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01704,2025-01-29,Delhi,North,Tier-1,35-44,Mobile App
+CUST01705,2024-08-07,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01706,2025-03-07,Jaipur,North,Tier-2,45-54,Web
+CUST01707,2024-12-24,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01708,2024-07-29,Lucknow,North,Tier-2,55+,Flagship Store
+CUST01709,2025-05-09,Bengaluru,South,Tier-1,35-44,Web
+CUST01710,2025-03-17,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST01711,2025-05-11,Kochi,South,Tier-2,25-34,Mobile App
+CUST01712,2024-04-02,Ahmedabad,West,Tier-2,45-54,Flagship Store
+CUST01713,2024-06-01,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01714,2025-03-17,Jaipur,North,Tier-2,18-24,Web
+CUST01715,2024-09-12,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01716,2025-03-26,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01717,2024-04-25,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01718,2025-01-24,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01719,2024-02-27,Pune,West,Tier-1,25-34,Flagship Store
+CUST01720,2024-12-01,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST01721,2024-03-31,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01722,2024-04-04,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01723,2025-04-17,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01724,2024-06-30,Hyderabad,South,Tier-1,35-44,Web
+CUST01725,2024-03-28,Indore,Central,Tier-2,18-24,Web
+CUST01726,2024-08-28,Bengaluru,South,Tier-1,35-44,Web
+CUST01727,2024-10-30,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01728,2024-08-19,Delhi,North,Tier-1,25-34,Web
+CUST01729,2024-01-15,Delhi,North,Tier-1,18-24,Web
+CUST01730,2024-11-04,Indore,Central,Tier-2,45-54,Web
+CUST01731,2024-02-16,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01732,2024-05-13,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01733,2024-06-09,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01734,2024-05-19,Pune,West,Tier-1,18-24,Web
+CUST01735,2025-03-22,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01736,2024-01-27,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01737,2024-12-25,Jaipur,North,Tier-2,25-34,Web
+CUST01738,2024-08-29,Delhi,North,Tier-1,35-44,Mobile App
+CUST01739,2024-07-14,Delhi,North,Tier-1,18-24,Mobile App
+CUST01740,2024-12-22,Pune,West,Tier-1,18-24,Mobile App
+CUST01741,2025-03-15,Indore,Central,Tier-2,35-44,Web
+CUST01742,2025-05-06,Lucknow,North,Tier-2,25-34,Web
+CUST01743,2025-03-08,Jaipur,North,Tier-2,18-24,Web
+CUST01744,2024-04-29,Delhi,North,Tier-1,25-34,Mobile App
+CUST01745,2025-01-07,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01746,2024-11-28,Kochi,South,Tier-2,25-34,Web
+CUST01747,2024-04-19,Kochi,South,Tier-2,25-34,Web
+CUST01748,2024-02-25,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST01749,2025-02-11,Delhi,North,Tier-1,25-34,Mobile App
+CUST01750,2025-03-04,Jaipur,North,Tier-2,25-34,Web
+CUST01751,2024-02-18,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01752,2024-08-12,Indore,Central,Tier-2,25-34,Web
+CUST01753,2025-04-17,Delhi,North,Tier-1,45-54,Mobile App
+CUST01754,2024-07-25,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01755,2024-09-04,Indore,Central,Tier-2,25-34,Web
+CUST01756,2024-01-10,Indore,Central,Tier-2,55+,Web
+CUST01757,2024-10-18,Mumbai,West,Tier-1,25-34,Web
+CUST01758,2024-06-30,Indore,Central,Tier-2,18-24,Web
+CUST01759,2024-10-28,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01760,2025-03-25,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST01761,2024-07-25,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01762,2024-01-03,Kochi,South,Tier-2,25-34,Web
+CUST01763,2024-07-16,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST01764,2024-05-21,Lucknow,North,Tier-2,45-54,Web
+CUST01765,2025-04-25,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01766,2024-11-24,Pune,West,Tier-1,35-44,Flagship Store
+CUST01767,2025-02-18,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01768,2024-08-10,Indore,Central,Tier-2,35-44,Web
+CUST01769,2025-04-05,Delhi,North,Tier-1,18-24,Flagship Store
+CUST01770,2025-03-26,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01771,2024-09-14,Pune,West,Tier-1,18-24,Web
+CUST01772,2024-06-11,Jaipur,North,Tier-2,45-54,Mobile App
+CUST01773,2024-03-17,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01774,2024-03-25,Pune,West,Tier-1,25-34,Mobile App
+CUST01775,2024-04-21,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01776,2024-06-03,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01777,2025-05-01,Jaipur,North,Tier-2,35-44,Web
+CUST01778,2024-04-12,Pune,West,Tier-1,35-44,Mobile App
+CUST01779,2024-04-28,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01780,2024-09-04,Kochi,South,Tier-2,25-34,Mobile App
+CUST01781,2024-12-23,Jaipur,North,Tier-2,25-34,Web
+CUST01782,2024-03-22,Mumbai,West,Tier-1,55+,Mobile App
+CUST01783,2024-10-28,Lucknow,North,Tier-2,18-24,Mobile App
+CUST01784,2025-03-29,Kochi,South,Tier-2,45-54,Web
+CUST01785,2025-04-04,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01786,2024-11-02,Mumbai,West,Tier-1,35-44,Web
+CUST01787,2025-03-30,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01788,2024-07-20,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01789,2024-05-31,Indore,Central,Tier-2,45-54,Mobile App
+CUST01790,2024-01-20,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01791,2024-03-20,Ahmedabad,West,Tier-2,25-34,Web
+CUST01792,2024-04-11,Delhi,North,Tier-1,55+,Web
+CUST01793,2025-03-05,Indore,Central,Tier-2,25-34,Mobile App
+CUST01794,2025-01-30,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST01795,2025-04-10,Pune,West,Tier-1,25-34,Flagship Store
+CUST01796,2024-11-04,Hyderabad,South,Tier-1,35-44,Web
+CUST01797,2024-05-26,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01798,2024-09-16,Bengaluru,South,Tier-1,35-44,Web
+CUST01799,2024-10-09,Jaipur,North,Tier-2,55+,Mobile App
+CUST01800,2024-12-24,Mumbai,West,Tier-1,18-24,Mobile App
+CUST01801,2024-02-24,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01802,2024-02-25,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01803,2025-02-17,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01804,2024-09-09,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01805,2024-07-20,Bengaluru,South,Tier-1,25-34,Web
+CUST01806,2024-09-20,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01807,2024-03-18,Ahmedabad,West,Tier-2,18-24,Web
+CUST01808,2024-05-24,Indore,Central,Tier-2,25-34,Mobile App
+CUST01809,2024-03-11,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01810,2025-04-11,Ahmedabad,West,Tier-2,35-44,Web
+CUST01811,2024-12-27,Hyderabad,South,Tier-1,35-44,Web
+CUST01812,2025-04-15,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01813,2024-03-27,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01814,2024-12-17,Mumbai,West,Tier-1,25-34,Mobile App
+CUST01815,2024-02-03,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01816,2025-04-28,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01817,2025-01-10,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST01818,2025-04-02,Kochi,South,Tier-2,18-24,Mobile App
+CUST01819,2024-05-24,Jaipur,North,Tier-2,25-34,Web
+CUST01820,2024-06-14,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01821,2025-02-21,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01822,2025-04-07,Pune,West,Tier-1,18-24,Web
+CUST01823,2024-03-22,Kochi,South,Tier-2,25-34,Mobile App
+CUST01824,2024-06-07,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01825,2025-01-24,Hyderabad,South,Tier-1,45-54,Flagship Store
+CUST01826,2024-10-10,Ahmedabad,West,Tier-2,45-54,Web
+CUST01827,2024-11-05,Pune,West,Tier-1,18-24,Flagship Store
+CUST01828,2024-04-19,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01829,2024-04-14,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST01830,2024-10-21,Pune,West,Tier-1,45-54,Web
+CUST01831,2024-03-20,Mumbai,West,Tier-1,25-34,Web
+CUST01832,2025-01-22,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01833,2024-03-02,Pune,West,Tier-1,25-34,Flagship Store
+CUST01834,2025-03-04,Lucknow,North,Tier-2,18-24,Web
+CUST01835,2024-09-17,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01836,2024-03-27,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01837,2024-01-27,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01838,2024-10-18,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01839,2024-02-25,Pune,West,Tier-1,25-34,Flagship Store
+CUST01840,2024-03-23,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01841,2024-11-05,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01842,2024-07-30,Mumbai,West,Tier-1,18-24,Mobile App
+CUST01843,2024-07-01,Indore,Central,Tier-2,25-34,Web
+CUST01844,2024-07-14,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01845,2025-05-08,Indore,Central,Tier-2,25-34,Mobile App
+CUST01846,2024-10-18,Indore,Central,Tier-2,25-34,Flagship Store
+CUST01847,2024-08-15,Jaipur,North,Tier-2,35-44,Mobile App
+CUST01848,2025-04-08,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01849,2024-12-17,Hyderabad,South,Tier-1,55+,Web
+CUST01850,2024-03-21,Pune,West,Tier-1,18-24,Flagship Store
+CUST01851,2024-02-22,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01852,2024-05-26,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST01853,2024-02-04,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01854,2024-12-03,Delhi,North,Tier-1,25-34,Mobile App
+CUST01855,2024-04-22,Indore,Central,Tier-2,18-24,Mobile App
+CUST01856,2024-09-05,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST01857,2024-02-12,Mumbai,West,Tier-1,35-44,Web
+CUST01858,2024-05-17,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01859,2024-04-25,Pune,West,Tier-1,45-54,Flagship Store
+CUST01860,2024-09-19,Indore,Central,Tier-2,25-34,Web
+CUST01861,2024-01-23,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01862,2024-08-08,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01863,2024-09-02,Pune,West,Tier-1,18-24,Mobile App
+CUST01864,2024-05-15,Pune,West,Tier-1,35-44,Mobile App
+CUST01865,2024-12-18,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01866,2024-05-10,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01867,2025-04-21,Hyderabad,South,Tier-1,25-34,Web
+CUST01868,2025-01-13,Pune,West,Tier-1,25-34,Mobile App
+CUST01869,2024-07-16,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01870,2024-09-21,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01871,2024-12-16,Indore,Central,Tier-2,25-34,Web
+CUST01872,2024-06-26,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01873,2025-04-11,Pune,West,Tier-1,35-44,Flagship Store
+CUST01874,2024-12-20,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01875,2024-09-22,Pune,West,Tier-1,35-44,Web
+CUST01876,2024-04-16,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST01877,2024-07-17,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST01878,2025-04-03,Jaipur,North,Tier-2,25-34,Web
+CUST01879,2024-07-01,Kochi,South,Tier-2,35-44,Mobile App
+CUST01880,2024-07-28,Hyderabad,South,Tier-1,45-54,Web
+CUST01881,2024-03-04,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01882,2025-04-18,Kochi,South,Tier-2,25-34,Mobile App
+CUST01883,2024-01-04,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST01884,2024-11-28,Pune,West,Tier-1,25-34,Web
+CUST01885,2024-12-08,Kochi,South,Tier-2,18-24,Web
+CUST01886,2024-09-05,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST01887,2024-06-26,Mumbai,West,Tier-1,35-44,Web
+CUST01888,2025-03-31,Kochi,South,Tier-2,35-44,Mobile App
+CUST01889,2024-11-09,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01890,2025-02-28,Bengaluru,South,Tier-1,25-34,Web
+CUST01891,2025-02-05,Kochi,South,Tier-2,25-34,Web
+CUST01892,2024-06-18,Pune,West,Tier-1,35-44,Flagship Store
+CUST01893,2025-01-23,Indore,Central,Tier-2,18-24,Mobile App
+CUST01894,2024-08-10,Lucknow,North,Tier-2,45-54,Web
+CUST01895,2025-01-05,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST01896,2025-05-02,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01897,2024-08-01,Ahmedabad,West,Tier-2,35-44,Web
+CUST01898,2024-11-23,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01899,2024-02-09,Ahmedabad,West,Tier-2,25-34,Web
+CUST01900,2024-08-24,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST01901,2025-05-13,Lucknow,North,Tier-2,55+,Mobile App
+CUST01902,2024-01-17,Indore,Central,Tier-2,25-34,Web
+CUST01903,2024-07-28,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01904,2024-06-03,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST01905,2024-10-10,Lucknow,North,Tier-2,18-24,Web
+CUST01906,2024-03-17,Indore,Central,Tier-2,55+,Web
+CUST01907,2024-04-21,Pune,West,Tier-1,18-24,Flagship Store
+CUST01908,2025-01-07,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01909,2024-12-20,Pune,West,Tier-1,18-24,Web
+CUST01910,2025-05-10,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01911,2024-11-21,Bengaluru,South,Tier-1,25-34,Web
+CUST01912,2024-08-27,Mumbai,West,Tier-1,35-44,Mobile App
+CUST01913,2024-12-23,Hyderabad,South,Tier-1,35-44,Web
+CUST01914,2024-09-15,Hyderabad,South,Tier-1,55+,Mobile App
+CUST01915,2024-03-31,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01916,2024-10-07,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01917,2024-09-23,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01918,2024-09-24,Hyderabad,South,Tier-1,25-34,Web
+CUST01919,2024-10-23,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST01920,2025-04-01,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST01921,2024-12-21,Indore,Central,Tier-2,45-54,Flagship Store
+CUST01922,2024-07-03,Delhi,North,Tier-1,25-34,Flagship Store
+CUST01923,2024-10-20,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST01924,2024-04-11,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST01925,2024-07-31,Kochi,South,Tier-2,25-34,Web
+CUST01926,2024-11-03,Indore,Central,Tier-2,18-24,Flagship Store
+CUST01927,2024-08-19,Bengaluru,South,Tier-1,45-54,Web
+CUST01928,2024-06-13,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST01929,2025-01-28,Indore,Central,Tier-2,25-34,Mobile App
+CUST01930,2024-01-23,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST01931,2024-12-26,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01932,2025-01-30,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01933,2024-06-28,Jaipur,North,Tier-2,18-24,Mobile App
+CUST01934,2025-01-26,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01935,2025-01-14,Kochi,South,Tier-2,25-34,Mobile App
+CUST01936,2024-02-28,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST01937,2024-10-31,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST01938,2024-03-07,Bengaluru,South,Tier-1,25-34,Web
+CUST01939,2024-07-23,Delhi,North,Tier-1,35-44,Web
+CUST01940,2024-05-10,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST01941,2024-03-25,Jaipur,North,Tier-2,25-34,Mobile App
+CUST01942,2024-10-10,Kochi,South,Tier-2,45-54,Mobile App
+CUST01943,2025-03-31,Pune,West,Tier-1,35-44,Mobile App
+CUST01944,2024-03-21,Indore,Central,Tier-2,25-34,Web
+CUST01945,2025-03-25,Kochi,South,Tier-2,25-34,Web
+CUST01946,2024-03-21,Bengaluru,South,Tier-1,55+,Web
+CUST01947,2025-04-26,Delhi,North,Tier-1,25-34,Web
+CUST01948,2024-12-14,Pune,West,Tier-1,25-34,Flagship Store
+CUST01949,2024-10-02,Mumbai,West,Tier-1,25-34,Web
+CUST01950,2025-03-16,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01951,2024-06-29,Jaipur,North,Tier-2,18-24,Web
+CUST01952,2024-05-28,Delhi,North,Tier-1,25-34,Mobile App
+CUST01953,2024-01-29,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST01954,2024-02-28,Pune,West,Tier-1,55+,Flagship Store
+CUST01955,2024-12-13,Hyderabad,South,Tier-1,18-24,Web
+CUST01956,2024-06-16,Kochi,South,Tier-2,25-34,Web
+CUST01957,2024-03-10,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST01958,2025-04-11,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01959,2024-08-28,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01960,2024-12-08,Lucknow,North,Tier-2,45-54,Flagship Store
+CUST01961,2024-12-05,Indore,Central,Tier-2,45-54,Web
+CUST01962,2025-05-12,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01963,2024-10-14,Indore,Central,Tier-2,18-24,Mobile App
+CUST01964,2024-06-12,Ahmedabad,West,Tier-2,25-34,Web
+CUST01965,2024-05-20,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST01966,2025-03-28,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST01967,2025-03-12,Bengaluru,South,Tier-1,25-34,Web
+CUST01968,2024-04-16,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST01969,2024-12-31,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01970,2024-10-07,Hyderabad,South,Tier-1,25-34,Web
+CUST01971,2024-08-27,Kochi,South,Tier-2,35-44,Mobile App
+CUST01972,2024-12-13,Indore,Central,Tier-2,25-34,Mobile App
+CUST01973,2024-02-13,Kochi,South,Tier-2,25-34,Flagship Store
+CUST01974,2024-11-09,Kochi,South,Tier-2,18-24,Flagship Store
+CUST01975,2024-12-15,Kochi,South,Tier-2,18-24,Web
+CUST01976,2024-07-24,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST01977,2024-12-16,Kochi,South,Tier-2,35-44,Flagship Store
+CUST01978,2024-01-27,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST01979,2024-08-24,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01980,2024-02-10,Indore,Central,Tier-2,25-34,Web
+CUST01981,2025-05-13,Lucknow,North,Tier-2,25-34,Mobile App
+CUST01982,2024-09-03,Indore,Central,Tier-2,25-34,Web
+CUST01983,2025-04-16,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST01984,2024-04-26,Mumbai,West,Tier-1,55+,Flagship Store
+CUST01985,2024-11-22,Mumbai,West,Tier-1,45-54,Mobile App
+CUST01986,2024-08-30,Ahmedabad,West,Tier-2,25-34,Web
+CUST01987,2025-03-22,Jaipur,North,Tier-2,45-54,Mobile App
+CUST01988,2024-07-09,Delhi,North,Tier-1,35-44,Mobile App
+CUST01989,2024-09-06,Indore,Central,Tier-2,18-24,Web
+CUST01990,2024-10-16,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST01991,2024-11-14,Pune,West,Tier-1,25-34,Mobile App
+CUST01992,2025-02-19,Lucknow,North,Tier-2,35-44,Mobile App
+CUST01993,2024-03-11,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST01994,2025-04-16,Delhi,North,Tier-1,25-34,Web
+CUST01995,2024-12-27,Pune,West,Tier-1,25-34,Web
+CUST01996,2024-04-10,Delhi,North,Tier-1,35-44,Flagship Store
+CUST01997,2024-03-04,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST01998,2024-05-10,Kochi,South,Tier-2,45-54,Flagship Store
+CUST01999,2025-02-23,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02000,2024-04-19,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST02001,2024-12-12,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02002,2025-04-24,Ahmedabad,West,Tier-2,25-34,Web
+CUST02003,2025-05-11,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02004,2025-03-16,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST02005,2024-06-02,Mumbai,West,Tier-1,25-34,Web
+CUST02006,2024-10-07,Lucknow,North,Tier-2,35-44,Web
+CUST02007,2025-02-20,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST02008,2024-12-23,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST02009,2024-05-01,Kochi,South,Tier-2,25-34,Web
+CUST02010,2024-07-06,Mumbai,West,Tier-1,18-24,Mobile App
+CUST02011,2024-12-15,Pune,West,Tier-1,35-44,Web
+CUST02012,2024-02-01,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02013,2024-12-09,Lucknow,North,Tier-2,25-34,Web
+CUST02014,2025-02-01,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST02015,2024-01-17,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02016,2024-05-23,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02017,2024-06-14,Delhi,North,Tier-1,18-24,Mobile App
+CUST02018,2024-07-13,Ahmedabad,West,Tier-2,18-24,Web
+CUST02019,2024-12-19,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02020,2024-09-08,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02021,2024-02-05,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST02022,2024-06-11,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02023,2024-08-11,Pune,West,Tier-1,18-24,Web
+CUST02024,2024-06-15,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02025,2024-02-20,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST02026,2024-07-24,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST02027,2025-01-07,Hyderabad,South,Tier-1,55+,Flagship Store
+CUST02028,2025-02-07,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02029,2025-03-25,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02030,2024-04-09,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02031,2024-08-28,Jaipur,North,Tier-2,45-54,Web
+CUST02032,2025-04-18,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02033,2024-11-13,Jaipur,North,Tier-2,25-34,Web
+CUST02034,2024-01-06,Pune,West,Tier-1,18-24,Mobile App
+CUST02035,2024-08-31,Ahmedabad,West,Tier-2,55+,Web
+CUST02036,2024-11-09,Indore,Central,Tier-2,25-34,Web
+CUST02037,2024-02-06,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST02038,2024-07-02,Mumbai,West,Tier-1,35-44,Web
+CUST02039,2025-02-15,Delhi,North,Tier-1,35-44,Mobile App
+CUST02040,2025-02-14,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02041,2024-01-03,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02042,2025-03-16,Bengaluru,South,Tier-1,35-44,Web
+CUST02043,2024-11-13,Mumbai,West,Tier-1,35-44,Web
+CUST02044,2024-03-12,Mumbai,West,Tier-1,18-24,Flagship Store
+CUST02045,2024-12-25,Pune,West,Tier-1,18-24,Flagship Store
+CUST02046,2024-11-07,Mumbai,West,Tier-1,25-34,Web
+CUST02047,2024-06-02,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02048,2024-08-30,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02049,2025-03-30,Indore,Central,Tier-2,45-54,Mobile App
+CUST02050,2025-01-24,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST02051,2024-01-21,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02052,2024-05-02,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02053,2024-10-02,Jaipur,North,Tier-2,18-24,Web
+CUST02054,2024-08-28,Indore,Central,Tier-2,35-44,Mobile App
+CUST02055,2025-03-07,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02056,2024-10-16,Mumbai,West,Tier-1,18-24,Web
+CUST02057,2025-01-19,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02058,2025-03-12,Kochi,South,Tier-2,25-34,Web
+CUST02059,2024-08-26,Pune,West,Tier-1,25-34,Mobile App
+CUST02060,2024-05-26,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02061,2025-02-03,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02062,2024-11-19,Indore,Central,Tier-2,45-54,Mobile App
+CUST02063,2024-07-08,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02064,2025-03-05,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02065,2024-08-13,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST02066,2025-04-26,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02067,2024-05-23,Mumbai,West,Tier-1,55+,Web
+CUST02068,2024-09-18,Jaipur,North,Tier-2,45-54,Mobile App
+CUST02069,2024-08-29,Mumbai,West,Tier-1,45-54,Mobile App
+CUST02070,2024-05-31,Indore,Central,Tier-2,25-34,Web
+CUST02071,2024-10-09,Kochi,South,Tier-2,35-44,Web
+CUST02072,2025-02-02,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02073,2024-08-17,Ahmedabad,West,Tier-2,18-24,Web
+CUST02074,2024-10-12,Kochi,South,Tier-2,18-24,Web
+CUST02075,2025-05-08,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02076,2024-11-03,Jaipur,North,Tier-2,25-34,Web
+CUST02077,2024-10-04,Bengaluru,South,Tier-1,55+,Mobile App
+CUST02078,2025-04-28,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST02079,2024-06-21,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST02080,2024-12-03,Kochi,South,Tier-2,45-54,Flagship Store
+CUST02081,2025-02-05,Pune,West,Tier-1,45-54,Mobile App
+CUST02082,2024-03-16,Delhi,North,Tier-1,18-24,Flagship Store
+CUST02083,2025-02-18,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02084,2024-10-25,Jaipur,North,Tier-2,45-54,Web
+CUST02085,2024-06-17,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02086,2024-01-05,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02087,2024-12-26,Kochi,South,Tier-2,18-24,Mobile App
+CUST02088,2024-10-23,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST02089,2024-10-01,Pune,West,Tier-1,45-54,Flagship Store
+CUST02090,2024-07-01,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST02091,2024-03-10,Kochi,South,Tier-2,35-44,Mobile App
+CUST02092,2024-05-30,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02093,2024-01-09,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02094,2024-10-16,Delhi,North,Tier-1,25-34,Web
+CUST02095,2024-02-26,Pune,West,Tier-1,25-34,Mobile App
+CUST02096,2024-08-30,Pune,West,Tier-1,18-24,Mobile App
+CUST02097,2025-03-23,Pune,West,Tier-1,18-24,Flagship Store
+CUST02098,2024-04-05,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02099,2024-08-20,Kochi,South,Tier-2,55+,Flagship Store
+CUST02100,2024-09-22,Indore,Central,Tier-2,18-24,Web
+CUST02101,2024-02-10,Kochi,South,Tier-2,35-44,Mobile App
+CUST02102,2024-04-07,Indore,Central,Tier-2,35-44,Mobile App
+CUST02103,2024-09-22,Pune,West,Tier-1,25-34,Flagship Store
+CUST02104,2024-07-21,Kochi,South,Tier-2,18-24,Flagship Store
+CUST02105,2024-09-23,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02106,2024-02-20,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02107,2024-07-04,Bengaluru,South,Tier-1,45-54,Web
+CUST02108,2024-02-06,Lucknow,North,Tier-2,45-54,Mobile App
+CUST02109,2024-08-27,Pune,West,Tier-1,45-54,Web
+CUST02110,2024-07-31,Pune,West,Tier-1,25-34,Flagship Store
+CUST02111,2024-09-07,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02112,2024-07-20,Indore,Central,Tier-2,25-34,Mobile App
+CUST02113,2024-11-22,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02114,2025-03-28,Bengaluru,South,Tier-1,45-54,Web
+CUST02115,2024-08-03,Indore,Central,Tier-2,25-34,Web
+CUST02116,2024-09-25,Delhi,North,Tier-1,35-44,Flagship Store
+CUST02117,2025-05-02,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02118,2024-09-07,Ahmedabad,West,Tier-2,55+,Flagship Store
+CUST02119,2024-10-12,Ahmedabad,West,Tier-2,25-34,Web
+CUST02120,2024-03-07,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02121,2024-02-16,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST02122,2024-12-06,Lucknow,North,Tier-2,25-34,Web
+CUST02123,2024-04-03,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02124,2024-06-27,Hyderabad,South,Tier-1,18-24,Web
+CUST02125,2024-08-15,Ahmedabad,West,Tier-2,35-44,Web
+CUST02126,2024-09-29,Jaipur,North,Tier-2,45-54,Mobile App
+CUST02127,2024-03-10,Delhi,North,Tier-1,35-44,Flagship Store
+CUST02128,2024-11-28,Mumbai,West,Tier-1,35-44,Web
+CUST02129,2024-07-28,Kochi,South,Tier-2,35-44,Flagship Store
+CUST02130,2024-11-08,Indore,Central,Tier-2,25-34,Web
+CUST02131,2025-01-19,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST02132,2025-03-15,Mumbai,West,Tier-1,55+,Flagship Store
+CUST02133,2024-03-03,Bengaluru,South,Tier-1,18-24,Web
+CUST02134,2024-08-08,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST02135,2024-02-21,Bengaluru,South,Tier-1,35-44,Flagship Store
+CUST02136,2024-07-02,Kochi,South,Tier-2,55+,Mobile App
+CUST02137,2025-05-15,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST02138,2025-05-11,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02139,2024-03-09,Jaipur,North,Tier-2,18-24,Mobile App
+CUST02140,2025-02-26,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02141,2024-12-24,Kochi,South,Tier-2,18-24,Flagship Store
+CUST02142,2025-02-03,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02143,2024-07-27,Jaipur,North,Tier-2,35-44,Mobile App
+CUST02144,2025-01-04,Pune,West,Tier-1,45-54,Web
+CUST02145,2024-07-22,Bengaluru,South,Tier-1,18-24,Web
+CUST02146,2024-10-30,Kochi,South,Tier-2,18-24,Web
+CUST02147,2024-01-19,Kochi,South,Tier-2,25-34,Mobile App
+CUST02148,2024-01-09,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02149,2024-09-18,Jaipur,North,Tier-2,25-34,Web
+CUST02150,2025-01-07,Jaipur,North,Tier-2,18-24,Mobile App
+CUST02151,2024-10-08,Hyderabad,South,Tier-1,45-54,Web
+CUST02152,2024-09-18,Jaipur,North,Tier-2,25-34,Web
+CUST02153,2024-12-26,Lucknow,North,Tier-2,25-34,Web
+CUST02154,2025-02-24,Pune,West,Tier-1,18-24,Flagship Store
+CUST02155,2024-04-16,Delhi,North,Tier-1,25-34,Web
+CUST02156,2024-12-15,Ahmedabad,West,Tier-2,45-54,Web
+CUST02157,2024-04-05,Jaipur,North,Tier-2,18-24,Mobile App
+CUST02158,2024-10-09,Delhi,North,Tier-1,25-34,Mobile App
+CUST02159,2024-04-22,Bengaluru,South,Tier-1,45-54,Web
+CUST02160,2024-01-26,Delhi,North,Tier-1,25-34,Web
+CUST02161,2025-02-04,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02162,2025-05-14,Lucknow,North,Tier-2,25-34,Web
+CUST02163,2024-03-26,Kochi,South,Tier-2,18-24,Web
+CUST02164,2024-01-31,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02165,2024-04-08,Pune,West,Tier-1,25-34,Web
+CUST02166,2025-04-02,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02167,2025-03-22,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02168,2025-03-02,Hyderabad,South,Tier-1,35-44,Web
+CUST02169,2024-09-05,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02170,2024-08-31,Pune,West,Tier-1,25-34,Web
+CUST02171,2024-11-17,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST02172,2024-03-04,Ahmedabad,West,Tier-2,25-34,Web
+CUST02173,2024-10-26,Kochi,South,Tier-2,25-34,Mobile App
+CUST02174,2024-06-01,Indore,Central,Tier-2,25-34,Mobile App
+CUST02175,2025-03-11,Delhi,North,Tier-1,35-44,Web
+CUST02176,2024-05-26,Mumbai,West,Tier-1,35-44,Web
+CUST02177,2024-01-11,Indore,Central,Tier-2,25-34,Mobile App
+CUST02178,2025-03-02,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02179,2024-10-13,Lucknow,North,Tier-2,45-54,Web
+CUST02180,2024-01-18,Kochi,South,Tier-2,55+,Mobile App
+CUST02181,2024-11-06,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST02182,2024-03-11,Pune,West,Tier-1,25-34,Mobile App
+CUST02183,2024-04-30,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST02184,2025-01-30,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02185,2024-06-06,Kochi,South,Tier-2,35-44,Mobile App
+CUST02186,2024-05-21,Jaipur,North,Tier-2,45-54,Web
+CUST02187,2024-08-03,Mumbai,West,Tier-1,25-34,Web
+CUST02188,2025-05-05,Delhi,North,Tier-1,35-44,Flagship Store
+CUST02189,2025-03-19,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST02190,2024-06-13,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02191,2024-08-03,Pune,West,Tier-1,18-24,Web
+CUST02192,2025-04-26,Lucknow,North,Tier-2,25-34,Web
+CUST02193,2024-02-01,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02194,2024-01-10,Indore,Central,Tier-2,25-34,Web
+CUST02195,2024-01-18,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02196,2024-12-30,Jaipur,North,Tier-2,55+,Web
+CUST02197,2024-10-11,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST02198,2024-02-27,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST02199,2024-08-25,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST02200,2025-04-07,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02201,2024-12-25,Hyderabad,South,Tier-1,25-34,Web
+CUST02202,2024-03-02,Indore,Central,Tier-2,45-54,Web
+CUST02203,2024-03-26,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02204,2025-01-27,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST02205,2025-05-13,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02206,2025-03-09,Indore,Central,Tier-2,18-24,Web
+CUST02207,2024-03-27,Kochi,South,Tier-2,25-34,Web
+CUST02208,2024-08-01,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02209,2024-06-10,Lucknow,North,Tier-2,25-34,Web
+CUST02210,2024-04-17,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02211,2025-02-06,Hyderabad,South,Tier-1,25-34,Web
+CUST02212,2024-05-07,Mumbai,West,Tier-1,18-24,Mobile App
+CUST02213,2025-03-23,Hyderabad,South,Tier-1,18-24,Web
+CUST02214,2025-01-28,Bengaluru,South,Tier-1,25-34,Web
+CUST02215,2025-02-25,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02216,2024-08-22,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST02217,2024-09-20,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02218,2025-03-22,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02219,2025-02-06,Indore,Central,Tier-2,18-24,Web
+CUST02220,2024-05-12,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02221,2024-10-07,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST02222,2024-12-13,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST02223,2024-09-18,Pune,West,Tier-1,25-34,Web
+CUST02224,2024-01-08,Pune,West,Tier-1,18-24,Flagship Store
+CUST02225,2024-07-28,Kochi,South,Tier-2,25-34,Mobile App
+CUST02226,2024-08-19,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02227,2024-08-17,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02228,2024-01-27,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02229,2025-05-02,Mumbai,West,Tier-1,18-24,Web
+CUST02230,2024-12-09,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST02231,2024-11-12,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02232,2024-10-21,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02233,2024-12-07,Ahmedabad,West,Tier-2,35-44,Web
+CUST02234,2024-02-25,Indore,Central,Tier-2,45-54,Mobile App
+CUST02235,2025-03-05,Jaipur,North,Tier-2,18-24,Mobile App
+CUST02236,2024-08-24,Kochi,South,Tier-2,35-44,Mobile App
+CUST02237,2025-03-11,Hyderabad,South,Tier-1,25-34,Web
+CUST02238,2024-06-11,Lucknow,North,Tier-2,55+,Mobile App
+CUST02239,2024-10-07,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST02240,2024-10-09,Pune,West,Tier-1,35-44,Mobile App
+CUST02241,2024-05-07,Indore,Central,Tier-2,25-34,Web
+CUST02242,2025-04-03,Jaipur,North,Tier-2,18-24,Web
+CUST02243,2024-06-27,Ahmedabad,West,Tier-2,25-34,Web
+CUST02244,2024-02-21,Ahmedabad,West,Tier-2,18-24,Web
+CUST02245,2024-10-05,Bengaluru,South,Tier-1,45-54,Web
+CUST02246,2024-07-02,Jaipur,North,Tier-2,18-24,Web
+CUST02247,2024-07-24,Lucknow,North,Tier-2,18-24,Mobile App
+CUST02248,2024-05-22,Mumbai,West,Tier-1,18-24,Mobile App
+CUST02249,2025-04-19,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02250,2024-08-03,Kochi,South,Tier-2,35-44,Mobile App
+CUST02251,2024-04-14,Kochi,South,Tier-2,25-34,Web
+CUST02252,2024-04-10,Pune,West,Tier-1,18-24,Web
+CUST02253,2025-03-08,Mumbai,West,Tier-1,55+,Flagship Store
+CUST02254,2024-08-17,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02255,2024-01-24,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02256,2024-06-18,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02257,2024-11-25,Pune,West,Tier-1,25-34,Web
+CUST02258,2025-03-08,Lucknow,North,Tier-2,35-44,Web
+CUST02259,2024-10-14,Pune,West,Tier-1,18-24,Mobile App
+CUST02260,2024-03-28,Hyderabad,South,Tier-1,25-34,Web
+CUST02261,2025-01-04,Hyderabad,South,Tier-1,35-44,Flagship Store
+CUST02262,2025-03-08,Hyderabad,South,Tier-1,35-44,Web
+CUST02263,2025-04-15,Bengaluru,South,Tier-1,25-34,Web
+CUST02264,2024-05-24,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02265,2025-04-10,Pune,West,Tier-1,25-34,Flagship Store
+CUST02266,2024-12-16,Jaipur,North,Tier-2,45-54,Web
+CUST02267,2024-08-06,Hyderabad,South,Tier-1,25-34,Web
+CUST02268,2024-01-27,Kochi,South,Tier-2,18-24,Mobile App
+CUST02269,2025-04-25,Delhi,North,Tier-1,18-24,Web
+CUST02270,2024-09-11,Ahmedabad,West,Tier-2,45-54,Web
+CUST02271,2025-02-24,Ahmedabad,West,Tier-2,18-24,Web
+CUST02272,2025-03-30,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST02273,2024-10-10,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST02274,2025-02-01,Lucknow,North,Tier-2,35-44,Web
+CUST02275,2024-12-19,Pune,West,Tier-1,45-54,Flagship Store
+CUST02276,2024-05-13,Kochi,South,Tier-2,25-34,Mobile App
+CUST02277,2024-06-24,Lucknow,North,Tier-2,25-34,Web
+CUST02278,2024-07-26,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02279,2025-01-12,Pune,West,Tier-1,35-44,Flagship Store
+CUST02280,2024-04-21,Jaipur,North,Tier-2,25-34,Web
+CUST02281,2025-01-11,Bengaluru,South,Tier-1,25-34,Web
+CUST02282,2024-06-19,Ahmedabad,West,Tier-2,25-34,Web
+CUST02283,2024-06-28,Kochi,South,Tier-2,18-24,Mobile App
+CUST02284,2024-08-03,Bengaluru,South,Tier-1,18-24,Mobile App
+CUST02285,2025-02-19,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02286,2024-10-10,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02287,2024-07-19,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02288,2025-05-13,Pune,West,Tier-1,25-34,Web
+CUST02289,2024-12-23,Pune,West,Tier-1,25-34,Mobile App
+CUST02290,2024-05-19,Pune,West,Tier-1,35-44,Mobile App
+CUST02291,2024-02-17,Hyderabad,South,Tier-1,18-24,Flagship Store
+CUST02292,2024-11-17,Bengaluru,South,Tier-1,25-34,Web
+CUST02293,2024-10-19,Indore,Central,Tier-2,45-54,Mobile App
+CUST02294,2024-12-30,Pune,West,Tier-1,25-34,Flagship Store
+CUST02295,2024-10-05,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02296,2024-09-26,Jaipur,North,Tier-2,35-44,Web
+CUST02297,2024-02-07,Pune,West,Tier-1,45-54,Flagship Store
+CUST02298,2024-02-01,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST02299,2025-02-13,Indore,Central,Tier-2,35-44,Web
+CUST02300,2025-03-31,Bengaluru,South,Tier-1,25-34,Web
+CUST02301,2024-11-13,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02302,2025-05-01,Hyderabad,South,Tier-1,35-44,Web
+CUST02303,2024-10-22,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02304,2024-01-13,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02305,2024-06-24,Kochi,South,Tier-2,25-34,Mobile App
+CUST02306,2024-03-15,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02307,2024-08-14,Kochi,South,Tier-2,18-24,Mobile App
+CUST02308,2024-02-15,Delhi,North,Tier-1,55+,Flagship Store
+CUST02309,2024-06-19,Pune,West,Tier-1,25-34,Web
+CUST02310,2024-02-27,Pune,West,Tier-1,25-34,Mobile App
+CUST02311,2025-01-18,Delhi,North,Tier-1,45-54,Flagship Store
+CUST02312,2024-03-15,Hyderabad,South,Tier-1,35-44,Web
+CUST02313,2025-03-30,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02314,2024-01-28,Kochi,South,Tier-2,55+,Flagship Store
+CUST02315,2024-01-09,Delhi,North,Tier-1,45-54,Web
+CUST02316,2024-08-22,Kochi,South,Tier-2,25-34,Mobile App
+CUST02317,2024-02-18,Indore,Central,Tier-2,35-44,Web
+CUST02318,2024-12-28,Pune,West,Tier-1,25-34,Mobile App
+CUST02319,2024-01-15,Indore,Central,Tier-2,35-44,Mobile App
+CUST02320,2024-01-31,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02321,2024-08-04,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02322,2024-02-09,Hyderabad,South,Tier-1,25-34,Web
+CUST02323,2025-02-25,Hyderabad,South,Tier-1,45-54,Web
+CUST02324,2024-04-19,Indore,Central,Tier-2,18-24,Flagship Store
+CUST02325,2024-12-12,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02326,2024-05-20,Indore,Central,Tier-2,35-44,Mobile App
+CUST02327,2024-11-22,Mumbai,West,Tier-1,25-34,Web
+CUST02328,2024-10-16,Pune,West,Tier-1,25-34,Web
+CUST02329,2024-03-29,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02330,2024-12-14,Indore,Central,Tier-2,35-44,Web
+CUST02331,2024-11-30,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02332,2024-05-02,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02333,2025-01-08,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02334,2024-03-15,Pune,West,Tier-1,25-34,Flagship Store
+CUST02335,2024-02-28,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02336,2024-05-06,Lucknow,North,Tier-2,35-44,Web
+CUST02337,2024-06-13,Pune,West,Tier-1,18-24,Web
+CUST02338,2024-09-18,Pune,West,Tier-1,25-34,Mobile App
+CUST02339,2024-03-19,Indore,Central,Tier-2,55+,Web
+CUST02340,2025-03-04,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02341,2024-05-20,Jaipur,North,Tier-2,35-44,Mobile App
+CUST02342,2024-12-13,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02343,2024-09-24,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02344,2025-01-10,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02345,2024-09-06,Hyderabad,South,Tier-1,55+,Mobile App
+CUST02346,2024-12-25,Kochi,South,Tier-2,25-34,Mobile App
+CUST02347,2025-01-07,Ahmedabad,West,Tier-2,18-24,Flagship Store
+CUST02348,2025-03-31,Ahmedabad,West,Tier-2,35-44,Mobile App
+CUST02349,2024-02-26,Delhi,North,Tier-1,55+,Web
+CUST02350,2024-01-05,Delhi,North,Tier-1,25-34,Mobile App
+CUST02351,2024-03-22,Indore,Central,Tier-2,35-44,Mobile App
+CUST02352,2025-04-05,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02353,2024-10-26,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST02354,2025-05-04,Pune,West,Tier-1,18-24,Mobile App
+CUST02355,2024-05-01,Ahmedabad,West,Tier-2,45-54,Mobile App
+CUST02356,2025-03-09,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02357,2024-12-21,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02358,2024-10-20,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02359,2024-04-19,Delhi,North,Tier-1,45-54,Web
+CUST02360,2024-03-13,Ahmedabad,West,Tier-2,55+,Mobile App
+CUST02361,2024-09-14,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02362,2025-02-12,Ahmedabad,West,Tier-2,25-34,Web
+CUST02363,2024-03-08,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02364,2025-03-13,Mumbai,West,Tier-1,35-44,Web
+CUST02365,2024-12-11,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST02366,2024-02-03,Lucknow,North,Tier-2,45-54,Web
+CUST02367,2024-08-08,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02368,2024-12-12,Kochi,South,Tier-2,45-54,Web
+CUST02369,2024-09-15,Hyderabad,South,Tier-1,25-34,Web
+CUST02370,2024-04-20,Ahmedabad,West,Tier-2,35-44,Web
+CUST02371,2025-03-17,Lucknow,North,Tier-2,25-34,Web
+CUST02372,2024-03-19,Bengaluru,South,Tier-1,45-54,Mobile App
+CUST02373,2024-04-10,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02374,2025-03-17,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02375,2025-03-24,Lucknow,North,Tier-2,18-24,Mobile App
+CUST02376,2024-12-30,Kochi,South,Tier-2,35-44,Flagship Store
+CUST02377,2024-10-24,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST02378,2024-06-11,Kochi,South,Tier-2,18-24,Flagship Store
+CUST02379,2024-01-23,Pune,West,Tier-1,25-34,Web
+CUST02380,2024-08-05,Delhi,North,Tier-1,18-24,Flagship Store
+CUST02381,2024-06-22,Ahmedabad,West,Tier-2,25-34,Web
+CUST02382,2024-05-20,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02383,2025-01-21,Ahmedabad,West,Tier-2,45-54,Web
+CUST02384,2025-04-03,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02385,2025-03-13,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02386,2024-06-16,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02387,2024-09-13,Kochi,South,Tier-2,18-24,Web
+CUST02388,2024-08-08,Mumbai,West,Tier-1,18-24,Mobile App
+CUST02389,2024-11-25,Pune,West,Tier-1,25-34,Flagship Store
+CUST02390,2025-03-18,Mumbai,West,Tier-1,45-54,Flagship Store
+CUST02391,2024-01-17,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST02392,2024-10-13,Pune,West,Tier-1,18-24,Web
+CUST02393,2025-03-26,Pune,West,Tier-1,25-34,Flagship Store
+CUST02394,2024-06-27,Indore,Central,Tier-2,18-24,Web
+CUST02395,2024-03-26,Delhi,North,Tier-1,45-54,Flagship Store
+CUST02396,2024-02-14,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02397,2025-05-09,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02398,2024-02-26,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02399,2025-04-23,Indore,Central,Tier-2,25-34,Web
+CUST02400,2024-05-03,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02401,2025-02-03,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02402,2025-05-11,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02403,2024-11-27,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02404,2024-05-03,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02405,2024-12-08,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02406,2025-02-27,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02407,2024-07-18,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02408,2024-02-06,Delhi,North,Tier-1,25-34,Web
+CUST02409,2025-04-26,Lucknow,North,Tier-2,25-34,Web
+CUST02410,2025-04-11,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02411,2024-08-21,Indore,Central,Tier-2,18-24,Mobile App
+CUST02412,2024-07-18,Mumbai,West,Tier-1,35-44,Web
+CUST02413,2024-07-17,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02414,2025-04-14,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02415,2024-12-26,Kochi,South,Tier-2,25-34,Mobile App
+CUST02416,2025-04-15,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02417,2025-03-18,Delhi,North,Tier-1,35-44,Web
+CUST02418,2025-03-18,Lucknow,North,Tier-2,35-44,Web
+CUST02419,2025-03-12,Delhi,North,Tier-1,35-44,Mobile App
+CUST02420,2024-02-23,Indore,Central,Tier-2,25-34,Mobile App
+CUST02421,2024-03-28,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02422,2025-05-02,Pune,West,Tier-1,25-34,Mobile App
+CUST02423,2024-10-19,Delhi,North,Tier-1,45-54,Web
+CUST02424,2025-02-21,Bengaluru,South,Tier-1,35-44,Web
+CUST02425,2024-05-27,Kochi,South,Tier-2,35-44,Mobile App
+CUST02426,2025-03-27,Pune,West,Tier-1,25-34,Flagship Store
+CUST02427,2024-07-04,Delhi,North,Tier-1,55+,Web
+CUST02428,2025-04-01,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02429,2024-07-02,Pune,West,Tier-1,25-34,Mobile App
+CUST02430,2025-04-14,Hyderabad,South,Tier-1,35-44,Web
+CUST02431,2024-10-01,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02432,2024-07-07,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02433,2024-07-10,Kochi,South,Tier-2,45-54,Flagship Store
+CUST02434,2024-06-25,Hyderabad,South,Tier-1,55+,Flagship Store
+CUST02435,2024-09-17,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02436,2024-05-18,Pune,West,Tier-1,35-44,Mobile App
+CUST02437,2024-08-09,Jaipur,North,Tier-2,45-54,Flagship Store
+CUST02438,2024-05-09,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02439,2024-10-05,Bengaluru,South,Tier-1,45-54,Web
+CUST02440,2024-02-08,Pune,West,Tier-1,35-44,Web
+CUST02441,2025-02-21,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST02442,2025-02-26,Pune,West,Tier-1,25-34,Web
+CUST02443,2024-07-07,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02444,2024-07-25,Pune,West,Tier-1,55+,Web
+CUST02445,2024-12-26,Lucknow,North,Tier-2,25-34,Web
+CUST02446,2025-02-25,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02447,2025-01-06,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02448,2025-01-26,Indore,Central,Tier-2,18-24,Mobile App
+CUST02449,2024-06-16,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST02450,2024-08-08,Delhi,North,Tier-1,25-34,Web
+CUST02451,2025-05-15,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02452,2025-03-06,Hyderabad,South,Tier-1,25-34,Web
+CUST02453,2024-04-29,Pune,West,Tier-1,35-44,Web
+CUST02454,2024-09-09,Hyderabad,South,Tier-1,18-24,Web
+CUST02455,2025-04-27,Pune,West,Tier-1,35-44,Flagship Store
+CUST02456,2024-08-08,Ahmedabad,West,Tier-2,18-24,Mobile App
+CUST02457,2024-05-17,Delhi,North,Tier-1,25-34,Web
+CUST02458,2025-03-27,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02459,2025-04-08,Jaipur,North,Tier-2,25-34,Web
+CUST02460,2024-06-03,Indore,Central,Tier-2,45-54,Web
+CUST02461,2024-09-13,Jaipur,North,Tier-2,18-24,Web
+CUST02462,2025-02-22,Bengaluru,South,Tier-1,45-54,Web
+CUST02463,2024-08-13,Jaipur,North,Tier-2,25-34,Web
+CUST02464,2024-01-06,Pune,West,Tier-1,18-24,Mobile App
+CUST02465,2025-05-07,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02466,2024-09-28,Hyderabad,South,Tier-1,25-34,Web
+CUST02467,2025-02-25,Pune,West,Tier-1,25-34,Flagship Store
+CUST02468,2024-01-03,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02469,2024-09-12,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST02470,2024-09-17,Mumbai,West,Tier-1,35-44,Web
+CUST02471,2024-09-24,Hyderabad,South,Tier-1,45-54,Web
+CUST02472,2024-05-11,Indore,Central,Tier-2,35-44,Web
+CUST02473,2024-09-29,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02474,2024-07-06,Lucknow,North,Tier-2,35-44,Web
+CUST02475,2024-05-04,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02476,2024-09-18,Kochi,South,Tier-2,35-44,Web
+CUST02477,2025-02-04,Kochi,South,Tier-2,25-34,Web
+CUST02478,2024-09-06,Kochi,South,Tier-2,35-44,Mobile App
+CUST02479,2025-02-21,Lucknow,North,Tier-2,25-34,Web
+CUST02480,2025-04-16,Delhi,North,Tier-1,25-34,Mobile App
+CUST02481,2025-01-13,Kochi,South,Tier-2,25-34,Flagship Store
+CUST02482,2024-10-07,Lucknow,North,Tier-2,25-34,Web
+CUST02483,2025-01-09,Hyderabad,South,Tier-1,25-34,Flagship Store
+CUST02484,2025-05-04,Mumbai,West,Tier-1,35-44,Web
+CUST02485,2025-04-16,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02486,2025-03-16,Pune,West,Tier-1,55+,Flagship Store
+CUST02487,2024-08-16,Jaipur,North,Tier-2,18-24,Mobile App
+CUST02488,2024-05-07,Bengaluru,South,Tier-1,25-34,Mobile App
+CUST02489,2024-03-20,Indore,Central,Tier-2,25-34,Web
+CUST02490,2024-03-20,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02491,2024-12-06,Ahmedabad,West,Tier-2,25-34,Flagship Store
+CUST02492,2024-06-19,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST02493,2024-04-18,Delhi,North,Tier-1,25-34,Web
+CUST02494,2025-01-01,Pune,West,Tier-1,18-24,Web
+CUST02495,2024-03-24,Kochi,South,Tier-2,25-34,Mobile App
+CUST02496,2024-03-12,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02497,2024-03-05,Mumbai,West,Tier-1,35-44,Web
+CUST02498,2024-07-04,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02499,2024-05-09,Indore,Central,Tier-2,25-34,Web
+CUST02500,2025-02-08,Mumbai,West,Tier-1,35-44,Flagship Store
+CUST02501,2024-08-31,Delhi,North,Tier-1,25-34,Flagship Store
+CUST02502,2024-05-20,Bengaluru,South,Tier-1,18-24,Web
+CUST02503,2024-08-07,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02504,2025-03-11,Bengaluru,South,Tier-1,18-24,Flagship Store
+CUST02505,2024-02-05,Lucknow,North,Tier-2,35-44,Web
+CUST02506,2025-03-29,Pune,West,Tier-1,35-44,Web
+CUST02507,2025-03-07,Indore,Central,Tier-2,45-54,Mobile App
+CUST02508,2024-01-20,Jaipur,North,Tier-2,25-34,Web
+CUST02509,2024-06-13,Delhi,North,Tier-1,25-34,Mobile App
+CUST02510,2024-03-24,Delhi,North,Tier-1,35-44,Mobile App
+CUST02511,2024-02-03,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02512,2024-05-30,Ahmedabad,West,Tier-2,25-34,Web
+CUST02513,2025-02-06,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02514,2024-08-31,Ahmedabad,West,Tier-2,25-34,Mobile App
+CUST02515,2024-06-13,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02516,2024-12-06,Bengaluru,South,Tier-1,55+,Flagship Store
+CUST02517,2024-07-21,Kochi,South,Tier-2,35-44,Web
+CUST02518,2024-12-14,Mumbai,West,Tier-1,18-24,Mobile App
+CUST02519,2024-01-08,Mumbai,West,Tier-1,35-44,Web
+CUST02520,2024-07-02,Kochi,South,Tier-2,18-24,Flagship Store
+CUST02521,2025-01-10,Jaipur,North,Tier-2,35-44,Web
+CUST02522,2025-03-12,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02523,2024-03-18,Hyderabad,South,Tier-1,25-34,Web
+CUST02524,2024-10-31,Jaipur,North,Tier-2,18-24,Flagship Store
+CUST02525,2024-06-26,Hyderabad,South,Tier-1,25-34,Mobile App
+CUST02526,2024-11-16,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02527,2024-04-12,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST02528,2024-01-12,Pune,West,Tier-1,35-44,Web
+CUST02529,2024-03-17,Ahmedabad,West,Tier-2,25-34,Web
+CUST02530,2025-01-12,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST02531,2024-11-24,Jaipur,North,Tier-2,45-54,Mobile App
+CUST02532,2024-08-13,Bengaluru,South,Tier-1,25-34,Web
+CUST02533,2025-04-26,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02534,2024-09-08,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02535,2025-04-05,Pune,West,Tier-1,25-34,Flagship Store
+CUST02536,2024-03-12,Bengaluru,South,Tier-1,55+,Web
+CUST02537,2024-11-04,Mumbai,West,Tier-1,55+,Web
+CUST02538,2024-06-30,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02539,2025-01-23,Hyderabad,South,Tier-1,25-34,Web
+CUST02540,2024-03-31,Mumbai,West,Tier-1,35-44,Web
+CUST02541,2024-07-15,Delhi,North,Tier-1,35-44,Flagship Store
+CUST02542,2025-01-11,Pune,West,Tier-1,35-44,Mobile App
+CUST02543,2024-11-22,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST02544,2024-10-24,Lucknow,North,Tier-2,35-44,Web
+CUST02545,2024-08-08,Mumbai,West,Tier-1,25-34,Web
+CUST02546,2024-03-01,Ahmedabad,West,Tier-2,45-54,Web
+CUST02547,2024-06-08,Mumbai,West,Tier-1,35-44,Mobile App
+CUST02548,2024-10-02,Ahmedabad,West,Tier-2,18-24,Web
+CUST02549,2025-05-15,Bengaluru,South,Tier-1,45-54,Web
+CUST02550,2024-12-12,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02551,2025-04-09,Delhi,North,Tier-1,18-24,Mobile App
+CUST02552,2024-05-05,Hyderabad,South,Tier-1,18-24,Web
+CUST02553,2024-03-31,Jaipur,North,Tier-2,18-24,Web
+CUST02554,2025-05-04,Ahmedabad,West,Tier-2,35-44,Flagship Store
+CUST02555,2024-03-24,Lucknow,North,Tier-2,35-44,Web
+CUST02556,2025-02-28,Mumbai,West,Tier-1,18-24,Web
+CUST02557,2024-04-12,Lucknow,North,Tier-2,35-44,Mobile App
+CUST02558,2025-01-28,Hyderabad,South,Tier-1,45-54,Mobile App
+CUST02559,2024-09-17,Jaipur,North,Tier-2,35-44,Flagship Store
+CUST02560,2025-02-28,Lucknow,North,Tier-2,18-24,Web
+CUST02561,2025-01-07,Kochi,South,Tier-2,35-44,Flagship Store
+CUST02562,2024-02-12,Mumbai,West,Tier-1,25-34,Web
+CUST02563,2025-02-22,Lucknow,North,Tier-2,18-24,Flagship Store
+CUST02564,2024-03-30,Lucknow,North,Tier-2,18-24,Mobile App
+CUST02565,2024-01-26,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST02566,2025-02-23,Lucknow,North,Tier-2,25-34,Flagship Store
+CUST02567,2025-05-08,Indore,Central,Tier-2,45-54,Web
+CUST02568,2024-09-10,Ahmedabad,West,Tier-2,25-34,Web
+CUST02569,2024-11-02,Indore,Central,Tier-2,35-44,Flagship Store
+CUST02570,2024-04-15,Lucknow,North,Tier-2,35-44,Flagship Store
+CUST02571,2024-11-02,Bengaluru,South,Tier-1,35-44,Mobile App
+CUST02572,2025-03-21,Ahmedabad,West,Tier-2,45-54,Web
+CUST02573,2024-01-25,Pune,West,Tier-1,25-34,Mobile App
+CUST02574,2024-03-08,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02575,2024-06-11,Delhi,North,Tier-1,25-34,Web
+CUST02576,2025-03-17,Ahmedabad,West,Tier-2,18-24,Web
+CUST02577,2024-03-20,Hyderabad,South,Tier-1,35-44,Mobile App
+CUST02578,2024-11-09,Bengaluru,South,Tier-1,25-34,Flagship Store
+CUST02579,2025-05-13,Lucknow,North,Tier-2,25-34,Mobile App
+CUST02580,2025-01-20,Bengaluru,South,Tier-1,45-54,Flagship Store
+CUST02581,2024-05-03,Mumbai,West,Tier-1,25-34,Mobile App
+CUST02582,2024-08-20,Mumbai,West,Tier-1,18-24,Web
+CUST02583,2024-08-26,Jaipur,North,Tier-2,25-34,Flagship Store
+CUST02584,2025-03-13,Kochi,South,Tier-2,25-34,Mobile App
+CUST02585,2025-02-01,Hyderabad,South,Tier-1,25-34,Web
+CUST02586,2025-05-10,Mumbai,West,Tier-1,25-34,Flagship Store
+CUST02587,2024-11-10,Pune,West,Tier-1,45-54,Mobile App
+CUST02588,2024-06-16,Delhi,North,Tier-1,35-44,Flagship Store
+CUST02589,2024-04-21,Hyderabad,South,Tier-1,45-54,Web
+CUST02590,2025-01-26,Pune,West,Tier-1,18-24,Mobile App
+CUST02591,2025-01-10,Indore,Central,Tier-2,25-34,Flagship Store
+CUST02592,2024-02-21,Kochi,South,Tier-2,35-44,Web
+CUST02593,2024-12-30,Indore,Central,Tier-2,25-34,Web
+CUST02594,2024-06-12,Hyderabad,South,Tier-1,18-24,Mobile App
+CUST02595,2024-06-18,Jaipur,North,Tier-2,25-34,Mobile App
+CUST02596,2024-03-21,Mumbai,West,Tier-1,25-34,Web
+CUST02597,2024-09-05,Lucknow,North,Tier-2,18-24,Web
+CUST02598,2025-01-04,Mumbai,West,Tier-1,25-34,Web
+CUST02599,2024-07-22,Kochi,South,Tier-2,45-54,Flagship Store
+CUST02600,2025-02-03,Jaipur,North,Tier-2,45-54,Mobile App
+CUST90001,2024-06-01,Pune,West,Tier-1,25-34,Web
+CUST90002,2024-06-01,Pune,West,Tier-1,25-34,Web
+CUST90003,2024-06-01,Pune,West,Tier-1,25-34,Web
+CUST90004,2024-06-01,Pune,West,Tier-1,25-34,Web
+CUST90005,2024-06-01,Pune,West,Tier-1,25-34,Web
+CUST99901,2025-01-10,Mumbai,West,Tier-1,25-34,Mobile App

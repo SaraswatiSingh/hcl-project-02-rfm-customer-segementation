@@ -1,0 +1,8 @@
+{
+  "raw_rows": 15970,
+  "exact_duplicates_removed": 43,
+  "null_customer_id_removed": 60,
+  "city_standardized_rows": 80,
+  "invalid_price_removed": 15,
+  "clean_rows": 15852
+}

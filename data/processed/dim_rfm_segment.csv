@@ -1,0 +1,8 @@
+segment_id,segment_name,priority_rank,action_playbook
+1,Champions,1,"VIP early access, referral rewards, zero heavy discounting"
+2,Loyal Customers,2,"Cross-sell bundles, loyalty points tier upgrade"
+3,New / Promising,3,"Onboarding drip, second-order incentive within 21 days"
+4,Need Attention,4,Limited-time nudge on browsed/past categories
+5,At Risk,5,Win-back voucher + personal outreach before churn
+6,Hibernating,6,Low-cost automated reactivation campaign
+7,Refund / Zero-Net,7,Quality feedback survey; exclude from paid retargeting
