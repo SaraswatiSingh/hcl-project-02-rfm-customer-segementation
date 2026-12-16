@@ -10,16 +10,22 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# Clean styling
 st.markdown("""
 <style>
-    .block-container { padding-top: 1.5rem; padding-bottom: 2rem; }
-    div[data-testid="stMetric"] {
-        background: #f8fafc;
-        border: 1px solid #e2e8f0;
-        padding: 14px 16px;
-        border-radius: 10px;
-    }
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+.block-container { padding-top: 1.4rem; padding-bottom: 2rem; }
+.kpi-card {
+    background: linear-gradient(145deg, #111827, #1e293b);
+    border: 1px solid #334155;
+    border-top: 3px solid #14b8a6;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+.kpi-label { color: #94a3b8; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+.kpi-value { color: #f8fafc; font-size: 1.75rem; font-weight: 700; line-height: 1.2; }
+.kpi-sub { color: #14b8a6; font-size: 0.78rem; margin-top: 6px; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -40,37 +46,40 @@ def load_data():
         on="segment_name",
         how="left",
     )
-
     audit_20 = pd.read_excel("data/verification/hand_check_20_customers.xlsx", sheet_name="RFM_Expected_Output")
     return df, seg_dim, dq, audit_20
 
 df, seg_dim, dq, audit_20 = load_data()
 
-# Sidebar Filters (Interactive Slicers)
-st.sidebar.header("Dashboard Filters")
-sel_regions = st.sidebar.multiselect("Region", sorted(df["region"].unique()), default=sorted(df["region"].unique()))
-sel_tiers = st.sidebar.multiselect("City Tier", sorted(df["city_tier"].unique()), default=sorted(df["city_tier"].unique()))
-sel_channels = st.sidebar.multiselect("Preferred Channel", sorted(df["preferred_channel"].unique()), default=sorted(df["preferred_channel"].unique()))
-sel_ages = st.sidebar.multiselect("Age Band", sorted(df["age_band"].unique()), default=sorted(df["age_band"].unique()))
-sel_segments = st.sidebar.multiselect("RFM Segment", seg_dim.sort_values("priority_rank")["segment_name"].tolist(), default=seg_dim.sort_values("priority_rank")["segment_name"].tolist())
+# Clean Sidebar Filters (empty = All selected, zero red pill clutter!)
+st.sidebar.markdown("## Filters")
+st.sidebar.caption("Leave blank to include all records, or pick specific values to slice.")
 
-filtered = df[
-    df["region"].isin(sel_regions)
-    & df["city_tier"].isin(sel_tiers)
-    & df["preferred_channel"].isin(sel_channels)
-    & df["age_band"].isin(sel_ages)
-    & df["segment_name"].isin(sel_segments)
-]
+sel_regions = st.sidebar.multiselect("Region", sorted(df["region"].unique()), default=[], placeholder="All Regions")
+sel_tiers = st.sidebar.multiselect("City Tier", sorted(df["city_tier"].unique()), default=[], placeholder="All City Tiers")
+sel_channels = st.sidebar.multiselect("Channel", sorted(df["preferred_channel"].unique()), default=[], placeholder="All Channels")
+sel_ages = st.sidebar.multiselect("Age Band", sorted(df["age_band"].unique()), default=[], placeholder="All Age Bands")
+sel_segments = st.sidebar.multiselect("RFM Segment", seg_dim.sort_values("priority_rank")["segment_name"].tolist(), default=[], placeholder="All Segments")
 
-# Header
-st.title("Retail Customer Segmentation — RFM Analytics")
-st.caption("Omnichannel D2C Cohort (2024–2025) | Deterministic Oracle-Aligned NTILE(5) Scoring")
+filtered = df.copy()
+if sel_regions:
+    filtered = filtered[filtered["region"].isin(sel_regions)]
+if sel_tiers:
+    filtered = filtered[filtered["city_tier"].isin(sel_tiers)]
+if sel_channels:
+    filtered = filtered[filtered["preferred_channel"].isin(sel_channels)]
+if sel_ages:
+    filtered = filtered[filtered["age_band"].isin(sel_ages)]
+if sel_segments:
+    filtered = filtered[filtered["segment_name"].isin(sel_segments)]
+
+st.markdown("## Retail Customer Segmentation — RFM Analytics")
+st.caption("Omnichannel D2C Cohort (2024–2025) • Deterministic Oracle 26ai & Python NTILE(5) Scoring")
 
 if filtered.empty:
-    st.warning("No customers match the selected filters. Adjust sidebar slicers to view data.")
+    st.warning("No customers match the current filters. Clear a filter in the sidebar.")
     st.stop()
 
-# Top KPI Cards
 total_cust = len(filtered)
 net_rev = filtered["monetary"].sum()
 gross_sales = filtered["gross_sales"].sum()
@@ -79,22 +88,24 @@ refund_rate = (total_refunds / gross_sales * 100) if gross_sales > 0 else 0.0
 avg_recency = filtered["recency_days"].mean()
 avg_freq = filtered["frequency"].mean()
 
+def render_kpi(col, label, value, sub, accent="#14b8a6"):
+    html = (
+        f'<div class="kpi-card" style="border-top-color:{accent};">'
+        f'<div class="kpi-label">{label}</div>'
+        f'<div class="kpi-value">{value}</div>'
+        f'<div class="kpi-sub" style="color:{accent};">{sub}</div>'
+        f'</div>'
+    )
+    col.markdown(html, unsafe_allow_html=True)
+
 c1, c2, c3, c4, c5 = st.columns(5)
-c1.metric("Total Customers", f"{total_cust:,}")
-c2.metric("Net Revenue", f"₹{net_rev / 1e6:.2f}M" if net_rev >= 1e6 else f"₹{net_rev:,.0f}")
-c3.metric("Refund Rate", f"{refund_rate:.2f}%")
-c4.metric("Avg Recency", f"{avg_recency:.1f} days")
-c5.metric("Avg Frequency", f"{avg_freq:.2f} orders")
+render_kpi(c1, "Total Customers", f"{total_cust:,}", "100% NTILE(5) Scored", "#14b8a6")
+render_kpi(c2, "Net Revenue", f"₹{net_rev / 1e6:.2f}M" if net_rev >= 1e6 else f"₹{net_rev:,.0f}", f"Gross: ₹{gross_sales / 1e6:.2f}M", "#38bdf8")
+render_kpi(c3, "Refund Rate", f"{refund_rate:.2f}%", f"Returns: ₹{total_refunds / 1e6:.2f}M", "#f59e0b")
+render_kpi(c4, "Avg Recency", f"{avg_recency:.1f} d", "Days since last order", "#a78bfa")
+render_kpi(c5, "Avg Frequency", f"{avg_freq:.2f}", "Orders per buyer", "#34d399")
 
-st.divider()
-
-# Tabs
-tab1, tab2, tab3, tab4 = st.tabs([
-    "Executive Overview",
-    "RFM Matrix & Playbook",
-    "Customer Explorer & 20-Row Audit",
-    "Data Quality & Edge Cases",
-])
+st.write("")
 
 # Build full segment summary keeping empty segments at 0
 seg_agg = filtered.groupby("segment_name").agg(
@@ -114,8 +125,15 @@ seg_full["customers"] = seg_full["customers"].astype(int)
 seg_full["customer_pct"] = (seg_full["customers"] / total_cust * 100).round(2)
 seg_full["revenue_pct"] = (seg_full["net_revenue"] / net_rev * 100).round(2) if net_rev > 0 else 0.0
 
+tab1, tab2, tab3, tab4 = st.tabs([
+    "Executive Overview",
+    "RFM Matrix & Playbook",
+    "Customer Explorer & 20-Row Audit",
+    "Data Quality & Validation",
+])
+
 with tab1:
-    col_l, col_r = st.columns(2)
+    col_l, col_r = st.columns([1.15, 1])
 
     with col_l:
         fig_bar = px.bar(
@@ -125,12 +143,20 @@ with tab1:
             orientation="h",
             text="customers",
             color="net_revenue",
-            color_continuous_scale="Tealgrn",
-            title="Net Revenue & Customer Size by Segment (Empty Segments Preserved)",
-            labels={"net_revenue": "Net Revenue (₹)", "segment_name": "Segment", "customers": "Customers"},
+            color_continuous_scale="Teal",
+            template="plotly_dark",
+            title="Net Revenue & Buyer Count by Segment",
+            labels={"net_revenue": "Net Revenue (₹)", "segment_name": "", "customers": "Customers"},
         )
-        fig_bar.update_traces(texttemplate="%{text} buyers", textposition="outside")
-        fig_bar.update_layout(yaxis={"categoryorder": "array", "categoryarray": seg_full["segment_name"].tolist()[::-1]}, coloraxis_showscale=False, height=430)
+        fig_bar.update_traces(texttemplate="%{text:,} buyers", textposition="outside")
+        fig_bar.update_layout(
+            yaxis={"categoryorder": "array", "categoryarray": seg_full["segment_name"].tolist()[::-1]},
+            coloraxis_showscale=False,
+            paper_bgcolor="rgba(0,0,0,0)",
+            plot_bgcolor="rgba(0,0,0,0)",
+            margin=dict(l=10, r=55, t=45, b=20),
+            height=410,
+        )
         st.plotly_chart(fig_bar, use_container_width=True)
 
     with col_r:
@@ -143,10 +169,15 @@ with tab1:
             path=["region", "city", "segment_name"],
             values="customers",
             color="net_revenue",
-            color_continuous_scale="Blues",
-            title="Interactive Drill-Down: Region → City → Segment (Click to Drill)",
+            color_continuous_scale="Tealgrn",
+            template="plotly_dark",
+            title="Interactive Drill-Down: Region → City → Segment",
         )
-        fig_sun.update_layout(height=430)
+        fig_sun.update_layout(
+            paper_bgcolor="rgba(0,0,0,0)",
+            margin=dict(l=10, r=10, t=45, b=10),
+            height=410,
+        )
         st.plotly_chart(fig_sun, use_container_width=True)
 
     fig_scat = px.scatter(
@@ -156,38 +187,63 @@ with tab1:
         size="customers",
         color="segment_name",
         hover_data=["avg_frequency", "customer_pct", "revenue_pct"],
-        title="Segment Positioning: Avg Recency vs Net Revenue (Bubble Size = Customer Count)",
-        labels={"avg_recency": "Avg Recency (Days)", "net_revenue": "Net Revenue (₹)"},
-        height=380,
+        template="plotly_dark",
+        title="Segment Positioning: Avg Recency vs Net Revenue (Bubble Size = Customers)",
+        labels={"avg_recency": "Avg Recency (Days)", "net_revenue": "Net Revenue (₹)", "segment_name": "Segment"},
+        height=360,
+    )
+    fig_scat.update_layout(
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        margin=dict(l=10, r=10, t=45, b=20),
     )
     st.plotly_chart(fig_scat, use_container_width=True)
 
 with tab2:
-    col_m1, col_m2 = st.columns([1.1, 1.3])
+    col_m1, col_m2 = st.columns([1, 1.35])
     with col_m1:
         heat = (
             filtered.pivot_table(index="r_score", columns="f_score", values="customer_id", aggfunc="count", fill_value=0)
             .reindex(index=[5, 4, 3, 2, 1], columns=[1, 2, 3, 4, 5], fill_value=0)
         )
+        heat.index = [f"R={r}" for r in heat.index]
+        heat.columns = [f"F={c}" for c in heat.columns]
         fig_heat = px.imshow(
             heat,
             text_auto=True,
-            color_continuous_scale="YlGnBu",
-            title="RFM Score Grid (Recency vs Frequency Customer Count)",
-            labels={"x": "Frequency Score (1=Low, 5=High)", "y": "Recency Score (5=Recent, 1=Old)", "color": "Customers"},
+            color_continuous_scale="Teal",
+            template="plotly_dark",
+            title="RFM Score Heatmap (Recency vs Frequency)",
+            labels={"x": "Frequency Score", "y": "Recency Score", "color": "Customers"},
         )
-        fig_heat.update_layout(height=420)
+        fig_heat.update_layout(
+            paper_bgcolor="rgba(0,0,0,0)",
+            plot_bgcolor="rgba(0,0,0,0)",
+            margin=dict(l=20, r=20, t=45, b=20),
+            height=420,
+        )
         st.plotly_chart(fig_heat, use_container_width=True)
 
     with col_m2:
         st.subheader("Segment Breakdown & Action Playbook")
         display_seg = seg_full[["segment_name", "customers", "customer_pct", "net_revenue", "revenue_pct", "avg_recency", "action_playbook"]].copy()
-        display_seg.columns = ["Segment", "Customers", "Cust %", "Net Revenue (₹)", "Rev %", "Avg Recency", "Recommended Action"]
-        st.dataframe(display_seg, use_container_width=True, hide_index=True, height=380)
+        display_seg.columns = ["Segment", "Customers", "Cust %", "Net Revenue (₹)", "Rev %", "Avg Recency", "Action Playbook"]
+        st.dataframe(
+            display_seg,
+            use_container_width=True,
+            hide_index=True,
+            height=380,
+            column_config={
+                "Net Revenue (₹)": st.column_config.NumberColumn(format="₹%,.0f"),
+                "Cust %": st.column_config.NumberColumn(format="%.2f%%"),
+                "Rev %": st.column_config.NumberColumn(format="%.2f%%"),
+                "Avg Recency": st.column_config.NumberColumn(format="%.1f d"),
+            },
+        )
 
 with tab3:
     st.subheader("Customer-Level RFM Explorer")
-    search_id = st.text_input("Search Customer ID (e.g., CUST90001, CUST99901, CUST00010)", "").strip().upper()
+    search_id = st.text_input("Search Customer ID (try CUST90001, CUST99901, CUST00010)", "").strip().upper()
     view_df = filtered if not search_id else filtered[filtered["customer_id"].str.contains(search_id, na=False)]
     cols_show = ["customer_id", "city", "region", "preferred_channel", "recency_days", "frequency", "gross_sales", "refund_amount", "monetary", "rfm_code", "segment_name"]
     st.dataframe(view_df[cols_show].sort_values("monetary", ascending=False), use_container_width=True, hide_index=True, height=320)
