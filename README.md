@@ -28,3 +28,7 @@ python python/04_load_to_oracle.py
 ## Verification Summary
 - **Python vs Oracle SQL:** 100% exact match across all 2,606 customers and all 7 segments (`Champions`: 621, `Loyal Customers`: 417, `At Risk`: 403, `Hibernating`: 618, `Need Attention`: 307, `New / Promising`: 204, `Refund / Zero-Net`: 36).
 - **Test Cases Validated:** Single-order buyers, negative refund lines & full-refund zero-net accounts, deterministic score ties (`CUST90001`-`CUST90005`), and empty segment preservation via `LEFT JOIN`.
+
+## Live Links
+- Dashboard: https://hcl-project-02-rfm-customer-2nhl.onrender.com
+- Demo Video: https://drive.google.com/file/d/1dWKUM-zpwkt96xwejt4uQuCsj9xMFtQA/view?usp=sharing
